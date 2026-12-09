@@ -1,0 +1,40 @@
+name: Veille SFAR
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # chaque lundi à 5 h 17 UTC (6 h 17 à Paris en hiver)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Relever les RFE et RPP de la SFAR
+        id: releve
+        run: |
+          rm -f veille/changements.md
+          python3 veille/veille_sfar.py
+          if [ -f veille/changements.md ]; then echo "alerte=oui" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Enregistrer le relevé
+        run: |
+          git config user.name "Veille SFAR"
+          git config user.email "veille@users.noreply.github.com"
+          git add veille/sfar-fiches.json veille/journal.md 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Veille SFAR : relevé du $(date +%d/%m/%Y)"
+          git push
+
+      - name: Ouvrir une alerte (vous recevez un courriel de GitHub)
+        if: steps.releve.outputs.alerte == 'oui'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Veille SFAR du $(date +%d/%m/%Y)" \
+            --body-file veille/changements.md
