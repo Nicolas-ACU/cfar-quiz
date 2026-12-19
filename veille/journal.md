@@ -1,1 +1,2 @@
 - 2026-12-09 : veille initialisée, 163 fiches RFE/RPP relevées.
+- 2026-12-19 : 2 changement(s).
