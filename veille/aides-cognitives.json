@@ -1,0 +1,314 @@
+[
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Organisation de la prise en charge des urgences vitales intra-hospitalières – adulte",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-adulte/",
+  "quiz": "AC-UVIH"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Désaturation au bloc",
+  "lien": "https://sfar.org/download/desaturation-au-bloc-2/",
+  "quiz": "AC-DESAT"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Choc hémorragique per et/ou postopératoire",
+  "lien": "https://sfar.org/download/choc-hemorragique-per-et-ou-post-operatoire/",
+  "quiz": "AC-CHOC"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "ACR sur asystolie au bloc opératoire",
+  "lien": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/",
+  "quiz": "AC-ACR-A"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "ACR sur TV ou FV au bloc opératoire",
+  "lien": "https://sfar.org/download/acr-sur-tv-ou-fv-au-bloc-operatoire/",
+  "quiz": "AC-ACR-FV"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Hyperthermie maligne adulte",
+  "lien": "https://sfar.org/download/hyperthermie-maligne-per-anesthesique/",
+  "quiz": "AC-HM"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Choc anaphylactique",
+  "lien": "https://sfar.org/download/acc-choc-anaphylactique/",
+  "quiz": "AC-ANA25"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Intubation en ventilation spontanée",
+  "lien": "https://sfar.org/download/intubation-en-ventilation-spontanee/",
+  "quiz": "ACAR-VA"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Intubation difficile en apnée au bloc opératoire",
+  "lien": "https://sfar.org/download/intubation-difficile-en-apnee-au-bloc-operatoire/",
+  "quiz": "ACAR-VA"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Intoxication aux anesthésiques locaux",
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/",
+  "quiz": "AC-LAST"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Panne d'alimentation électrique",
+  "lien": "https://sfar.org/download/panne-dalimentation-electrique/",
+  "quiz": "AC-ELEC"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Panne d'alimentation en oxygène",
+  "lien": "https://sfar.org/download/panne-dalimentation-en-o2-au-bloc-operatoire/",
+  "quiz": "AC-O2"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Embolie gazeuse",
+  "lien": "https://sfar.org/download/embolie-gazeuse/",
+  "quiz": "AC-EG"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Bradycardie",
+  "lien": "https://sfar.org/download/bradycardie/",
+  "quiz": "AC-BRADY"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Principes de gestion de crise",
+  "lien": "https://sfar.org/download/gestion-dune-situation-de-crise/",
+  "quiz": "AC-CRISE"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Rachianesthésie totale",
+  "lien": "https://sfar.org/download/rachianesthesie-totale/",
+  "quiz": "AC-RAT"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Feu au bloc opératoire et sur patient",
+  "lien": "https://sfar.org/download/feu-au-bloc-operatoire-et-sur-patient/",
+  "quiz": "AC-FEU"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Tachycardie brutale",
+  "lien": "https://sfar.org/download/tachycardie-brutale/",
+  "quiz": "AC-TACHY"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Insuffisance d'analgésie en cours de césarienne sous APM",
+  "lien": "https://sfar.org/download/insuffisance-danalgesie-en-cours-de-cesarienne-sous-anesthesie-peri-medullaire/",
+  "quiz": "AC-CESAR"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Retard de réveil chez l'adulte après AG",
+  "lien": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/",
+  "quiz": "AC-REVEIL"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Fibro-intubation vigile",
+  "lien": "https://sfar.org/download/fibro-intubation-vigile/",
+  "quiz": "AC-FIBRO"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Cathéter intra-osseux",
+  "lien": "https://sfar.org/download/acc-catheter-intra-osseux/",
+  "quiz": "AC-IO"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Crise convulsive en périopératoire",
+  "lien": "https://sfar.org/download/crise-convulsive-en-perioperatoire/",
+  "quiz": "AC-CONV"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Événement indésirable grave / décès",
+  "lien": "https://sfar.org/download/evenement-indesirables-graves-deces/",
+  "quiz": "AC-EIG"
+ },
+ {
+  "dossier": "Bloc opératoire adulte",
+  "titre": "Feu patient au bloc opératoire",
+  "lien": "https://sfar.org/download/feu-patient-au-bloc-operatoire/",
+  "quiz": "AC-FEU"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Organisation de la prise en charge des urgences vitales intra-hospitalières – enfant",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/",
+  "quiz": "AC-UVIH-P"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "ACR chez l'enfant au bloc opératoire",
+  "lien": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/",
+  "quiz": "AC-P-ACR"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Hyperthermie maligne pédiatrique",
+  "lien": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/",
+  "quiz": "AC-P-HM"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Anaphylaxie grade II en pédiatrie",
+  "lien": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/",
+  "quiz": "AC-P-ANA"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Intoxication aux anesthésiques locaux en pédiatrie",
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/",
+  "quiz": "AC-P-LAST"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Laryngospasme en pédiatrie",
+  "lien": "https://sfar.org/download/laryngospasme-en-pediatrie/",
+  "quiz": "AC-P-LARYNX"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "IOT difficile non prévue chez un enfant < 8 ans",
+  "lien": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/",
+  "quiz": "AC-P-IOT"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Ventilation au masque difficile chez un enfant < 8 ans",
+  "lien": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/",
+  "quiz": "AC-P-VMD"
+ },
+ {
+  "dossier": "Bloc opératoire enfant",
+  "titre": "Bronchospasme",
+  "lien": "https://sfar.org/download/bronchospasme/",
+  "quiz": "AC-P-BRONCHO"
+ },
+ {
+  "dossier": "Salle de naissance",
+  "titre": "ACR maternel au bloc obstétrical",
+  "lien": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/",
+  "quiz": "AC-O-ACR"
+ },
+ {
+  "dossier": "Salle de naissance",
+  "titre": "Réanimation du nouveau-né en salle de naissance",
+  "lien": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/",
+  "quiz": "AC-O-NN"
+ },
+ {
+  "dossier": "Salle de naissance",
+  "titre": "Hémorragie du post-partum",
+  "lien": "https://sfar.org/download/hemorragie-du-post-partum/",
+  "quiz": "AC-O-HPP"
+ },
+ {
+  "dossier": "Salle de naissance",
+  "titre": "Embolie amniotique",
+  "lien": "https://sfar.org/download/embolie-amniotique/",
+  "quiz": "AC-O-EA"
+ },
+ {
+  "dossier": "Salle de naissance",
+  "titre": "Éclampsie",
+  "lien": "https://sfar.org/download/eclampsie-2/",
+  "quiz": "AC-O-ECL"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Choc hémorragique post-traumatique",
+  "lien": "https://sfar.org/download/acc-choc-hemorragique-trauma/",
+  "quiz": "AC-CHOC-T"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "ACR en réanimation adulte",
+  "lien": "https://sfar.org/download/acr-en-reanimation-adulte/",
+  "quiz": "AC-R-ACR"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Extubation accidentelle en réanimation",
+  "lien": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/",
+  "quiz": "AC-R-EXTUB"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Désaturation brutale en réanimation",
+  "lien": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/",
+  "quiz": "AC-R-DESAT"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Intubation difficile en réanimation",
+  "lien": "https://sfar.org/download/intubation-difficile-en-reanimation/",
+  "quiz": "AC-R-IOT"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Hypotension artérielle brutale en réanimation",
+  "lien": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/",
+  "quiz": "AC-R-HTA"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Effet indésirable receveur (EIR) transfusionnel",
+  "lien": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/",
+  "quiz": "AC-EIR"
+ },
+ {
+  "dossier": "Réanimation",
+  "titre": "Ventilation du SDRA (COVID-19)",
+  "lien": "https://sfar.org/download/ventilation-du-sdra-covid-19/",
+  "quiz": "remplacée par RFE SDRA 2024"
+ },
+ {
+  "dossier": "Trauma",
+  "titre": "Aides cognitives trauma en préhospitalier",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/",
+  "quiz": "AC-TR-PRE"
+ },
+ {
+  "dossier": "Trauma",
+  "titre": "Aides cognitives trauma en intrahospitalier",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/",
+  "quiz": "AC-TR-INTRA"
+ },
+ {
+  "dossier": "SSPI",
+  "titre": "Désaturation en SSPI, patient intubé",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-intube/",
+  "quiz": "AC-SSPI-DI"
+ },
+ {
+  "dossier": "SSPI",
+  "titre": "Désaturation en SSPI, patient extubé",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-extube/",
+  "quiz": "AC-SSPI-DX"
+ },
+ {
+  "dossier": "SSPI",
+  "titre": "Hypotension en SSPI",
+  "lien": "https://sfar.org/download/hypotension-en-sspi/",
+  "quiz": "AC-SSPI-HTA"
+ }
+]
