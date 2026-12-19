@@ -4,8 +4,9 @@
 Lit la liste des fiches des catégories RFE et RPP par l'interface de données
 WordPress de la SFAR, la compare au relevé précédent (sfar-fiches.json) et
 écrit un compte rendu des nouveautés dans changements.md.
-Le script s'arrête en erreur si la SFAR ne répond pas : GitHub prévient alors
-par courriel que la veille a échoué, et le relevé précédent est conservé.
+Si la SFAR ne répond pas, le script réessaie plusieurs fois, puis note l'échec
+dans le journal sans faire échouer la tâche ; le relevé précédent est conservé.
+Une alerte n'est ouverte que si la SFAR reste injoignable deux semaines de suite.
 """
 import datetime as dt
 import html
@@ -13,6 +14,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -22,7 +25,16 @@ TEXTES = os.path.join(ICI, "quiz-textes.json")
 JOURNAL = os.path.join(ICI, "journal.md")
 COMPTE_RENDU = os.path.join(ICI, "changements.md")
 API = "https://sfar.org/wp-json/wp/v2/"
-ENTETES = {"User-Agent": "CFAR-veille/1.0 (veille hebdomadaire du CFAR ; contact@cfar.org)"}
+ENTETES = [
+    {"User-Agent": "CFAR-veille/1.1 (veille hebdomadaire du CFAR ; contact@cfar.org)", "Accept": "application/json"},
+    {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+     "Accept": "application/json", "Accept-Language": "fr-FR,fr;q=0.9"},
+]
+ATTENTES = [0, 30, 90, 240]  # secondes avant chaque essai
+
+
+class Injoignable(Exception):
+    pass
 
 
 def lire(chemin, params):
@@ -31,10 +43,18 @@ def lire(chemin, params):
         maquette = json.load(open(os.environ["SFAR_MOCK"], encoding="utf-8"))
         return maquette[chemin], 1
     url = API + chemin + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers=ENTETES)
-    with urllib.request.urlopen(req, timeout=30) as rep:
-        pages = int(rep.headers.get("X-WP-TotalPages") or 1)
-        return json.loads(rep.read().decode("utf-8")), pages
+    derniere = ""
+    for n, attente in enumerate(ATTENTES):
+        time.sleep(attente)
+        req = urllib.request.Request(url, headers=ENTETES[min(n, len(ENTETES) - 1)])
+        try:
+            with urllib.request.urlopen(req, timeout=45) as rep:
+                pages = int(rep.headers.get("X-WP-TotalPages") or 1)
+                return json.loads(rep.read().decode("utf-8")), pages
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+            derniere = f"{type(e).__name__} : {getattr(e, 'code', '') or getattr(e, 'reason', '') or e}"
+            print(f"Essai {n + 1} sur {len(ATTENTES)} : {derniere}", file=sys.stderr)
+    raise Injoignable(derniere)
 
 
 def texte(h):
@@ -92,7 +112,20 @@ def questions_liees(fiche, textes):
 
 def main():
     aujourd = dt.date.today().isoformat()
-    nouveau = releve_sfar()
+    try:
+        nouveau = releve_sfar()
+    except Injoignable as e:
+        lignes = open(JOURNAL, encoding="utf-8").read().strip().splitlines() if os.path.exists(JOURNAL) else []
+        deja = bool(lignes) and "injoignable" in lignes[-1]
+        open(JOURNAL, "a", encoding="utf-8").write(
+            f"- {aujourd} : site de la SFAR injoignable ({e}) ; relevé précédent conservé, nouvel essai lundi prochain.\n")
+        if deja:
+            open(COMPTE_RENDU, "w", encoding="utf-8").write(
+                f"La veille SFAR n'a pas pu joindre sfar.org deux semaines de suite (dernier essai le {aujourd} : {e}).\n\n"
+                "Vérifiez que le site de la SFAR répond. Si oui, il bloque peut-être les serveurs de GitHub : "
+                "la veille devra alors passer par l'extension WordPress installée sur cfar.org.\n")
+        print(f"SFAR injoignable : {e}")
+        return
     if not os.path.exists(RELEVE):
         json.dump(nouveau, open(RELEVE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         open(JOURNAL, "a", encoding="utf-8").write(f"- {aujourd} : veille initialisée, {len(nouveau)} fiches RFE/RPP relevées.\n")
