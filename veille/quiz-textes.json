@@ -444,105 +444,105 @@
   "code": "AC-EG",
   "titre": "Aide cognitive — Embolie gazeuse iatrogène",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/embolie-gazeuse/",
   "questions": 3
  },
  {
   "code": "AC-EIG",
   "titre": "Aide cognitive — Événement indésirable grave / décès : actions et communication avec les proches",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 2
+  "lien": "https://sfar.org/download/evenement-indesirables-graves-deces/",
+  "questions": 3
  },
  {
   "code": "AC-CRISE",
   "titre": "Aide cognitive — Gestion d'une situation de crise",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/gestion-dune-situation-de-crise/",
   "questions": 1
  },
  {
   "code": "AC-TACHY",
   "titre": "Aide cognitive — Tachycardie brutale",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 2
+  "lien": "https://sfar.org/download/tachycardie-brutale/",
+  "questions": 3
  },
  {
   "code": "AC-ACR-A",
   "titre": "Aide cognitive — Arrêt cardiaque sur asystolie au bloc opératoire",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 2
+  "lien": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/",
+  "questions": 4
  },
  {
   "code": "AC-ACR-FV",
   "titre": "Aide cognitive — Arrêt cardiaque sur TV ou FV au bloc opératoire",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/acr-sur-tv-ou-fv-au-bloc-operatoire/",
   "questions": 2
  },
  {
   "code": "AC-CESAR",
   "titre": "Aide cognitive — Insuffisance d'analgésie au cours d'une césarienne sous APM (CAMR–CARO–CNGOF)",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/insuffisance-danalgesie-en-cours-de-cesarienne-sous-anesthesie-peri-medullaire/",
   "questions": 2
  },
  {
   "code": "AC-LAST",
-  "titre": "Aide cognitive — Intoxication aux anesthésiques locaux",
+  "titre": "Aide cognitive — Intoxication aux anesthésiques locaux chez l'adulte",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/toxicite-aux-al/",
-  "questions": 3
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/",
+  "questions": 4
  },
  {
   "code": "AC-REVEIL",
   "titre": "Aide cognitive — Retard de réveil chez l'adulte",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 3
+  "lien": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/",
+  "questions": 4
  },
  {
   "code": "AC-BRADY",
-  "titre": "Aide cognitive — Bradycardie",
+  "titre": "Aide cognitive — Bradycardie chez l'adulte (bloc et réanimation)",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 3
+  "lien": "https://sfar.org/download/bradycardie/",
+  "questions": 4
  },
  {
   "code": "AC-FEU",
-  "titre": "Aide cognitive — Feu au bloc opératoire",
+  "titre": "Aide cognitive — Feu patient au bloc opératoire",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 2
+  "lien": "https://sfar.org/download/feu-patient-au-bloc-operatoire/",
+  "questions": 3
  },
  {
   "code": "AC-HM",
-  "titre": "Aide cognitive — Hyperthermie maligne",
+  "titre": "Aide cognitive — Hyperthermie maligne (Dantrium® et Agilus®)",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 2
+  "lien": "https://sfar.org/download/hyperthermie-maligne-per-anesthesique/",
+  "questions": 3
  },
  {
   "code": "AC-ELEC",
   "titre": "Aide cognitive — Panne d'alimentation électrique",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/panne-dalimentation-electrique/",
   "questions": 1
  },
  {
   "code": "AC-O2",
   "titre": "Aide cognitive — Panne d'alimentation en oxygène au bloc opératoire",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
-  "questions": 1
+  "lien": "https://sfar.org/download/panne-dalimentation-en-o2-au-bloc-operatoire/",
+  "questions": 2
  },
  {
   "code": "AC-RAT",
   "titre": "Aide cognitive — Rachianesthésie totale (CAMR et comité douleur-ALR)",
   "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "lien": "https://sfar.org/download/rachianesthesie-totale/",
   "questions": 2
  },
  {
@@ -859,5 +859,229 @@
   "emetteur": "ERC–ESICM",
   "lien": "https://www.erc.edu/media/atqopqm4/gl2025-07-post-resus-e.pdf",
   "questions": 6
+ },
+ {
+  "code": "AC-CHOC",
+  "titre": "Aide cognitive — Choc hémorragique per et/ou postopératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/choc-hemorragique-per-et-ou-post-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-DESAT",
+  "titre": "Aide cognitive — Désaturation au bloc opératoire (patient intubé ou sous dispositif supraglottique)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/desaturation-au-bloc-2/",
+  "questions": 3
+ },
+ {
+  "code": "AC-FIBRO",
+  "titre": "Aide cognitive — Fibro-intubation vigile pour intubation difficile prévue (CAMR–CARORL)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/fibro-intubation-vigile/",
+  "questions": 2
+ },
+ {
+  "code": "AC-UVIH",
+  "titre": "Aide cognitive — Urgence vitale et arrêt cardiaque en service d'hospitalisation conventionnelle (adulte)",
+  "emetteur": "HAS–SFAR",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-adulte/",
+  "questions": 2
+ },
+ {
+  "code": "AC-CONV",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Crise convulsive périopératoire (hors pédiatrie)",
+  "lien": "https://sfar.org/download/crise-convulsive-en-perioperatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-IO",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Cathéter intra-osseux",
+  "lien": "https://sfar.org/download/acc-catheter-intra-osseux/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-BRONCHO",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Bronchospasme en pédiatrie",
+  "lien": "https://sfar.org/download/bronchospasme/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-VMD",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Ventilation au masque facial difficile chez l'enfant de moins de 8 ans",
+  "lien": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-IOT",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Intubation difficile non prévue chez l'enfant de moins de 8 ans",
+  "lien": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-LARYNX",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Laryngospasme en pédiatrie",
+  "lien": "https://sfar.org/download/laryngospasme-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-LAST",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Intoxication aux anesthésiques locaux en pédiatrie",
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-ANA",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Anaphylaxie de grade ≥ II en pédiatrie",
+  "lien": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-HM",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Hyperthermie maligne en pédiatrie",
+  "lien": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-ACR",
+  "emetteur": "CAMR–ADARPEF",
+  "titre": "Aide cognitive — Arrêt cardiaque chez l'enfant au bloc opératoire",
+  "lien": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-HTA",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Hypotension en SSPI",
+  "lien": "https://sfar.org/download/hypotension-en-sspi/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-DX",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Désaturation en SSPI, patient extubé",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-extube/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-DI",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Désaturation en SSPI, patient intubé",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-intube/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-IOT",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Intubation difficile imprévue en réanimation",
+  "lien": "https://sfar.org/download/intubation-difficile-en-reanimation/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-DESAT",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Désaturation brutale inattendue en réanimation (patient ventilé)",
+  "lien": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-EXTUB",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Extubation accidentelle en réanimation",
+  "lien": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-ACR",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Arrêt cardiaque en service de réanimation",
+  "lien": "https://sfar.org/download/acr-en-reanimation-adulte/",
+  "questions": 1
+ },
+ {
+  "code": "AC-CHOC-T",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Choc hémorragique post-traumatique",
+  "lien": "https://sfar.org/download/acc-choc-hemorragique-trauma/",
+  "questions": 2
+ },
+ {
+  "code": "AC-TR-PRE",
+  "emetteur": "SFAR–SFMU",
+  "titre": "Aides cognitives trauma grave en préhospitalier (SFAR–SFMU)",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/",
+  "questions": 3
+ },
+ {
+  "code": "AC-TR-INTRA",
+  "emetteur": "SFAR–SFMU",
+  "titre": "Aides cognitives trauma grave en intrahospitalier (SFAR–SFMU)",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-ACR",
+  "emetteur": "CAMR–CARO",
+  "titre": "Aide cognitive — Arrêt cardiaque maternel",
+  "lien": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-NN",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Réanimation du nouveau-né en salle de naissance",
+  "lien": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-HPP",
+  "emetteur": "CAMR–CARO",
+  "titre": "Aide cognitive — Hémorragie du post-partum",
+  "lien": "https://sfar.org/download/hemorragie-du-post-partum/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-EA",
+  "emetteur": "CAMR–CARO",
+  "titre": "Aide cognitive — Embolie amniotique",
+  "lien": "https://sfar.org/download/embolie-amniotique/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-ECL",
+  "emetteur": "CAMR–CARO",
+  "titre": "Aide cognitive — Éclampsie",
+  "lien": "https://sfar.org/download/eclampsie-2/",
+  "questions": 2
+ },
+ {
+  "code": "AC-UVIH-P",
+  "emetteur": "HAS–SFAR",
+  "titre": "Aide cognitive — Urgence vitale et arrêt cardiaque pédiatriques en service d'hospitalisation conventionnelle",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/",
+  "questions": 2
+ },
+ {
+  "code": "AC-EIR",
+  "emetteur": "CAMR–SFVTT",
+  "titre": "Aide cognitive — Effet indésirable receveur (EIR) transfusionnel",
+  "lien": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/",
+  "questions": 2
+ },
+ {
+  "code": "AC-R-HTA",
+  "emetteur": "CAMR–SFAR",
+  "titre": "Aide cognitive — Hypotension artérielle brutale en réanimation",
+  "lien": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/",
+  "questions": 2
  }
 ]
