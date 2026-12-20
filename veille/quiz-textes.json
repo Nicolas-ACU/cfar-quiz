@@ -95,7 +95,7 @@
   "titre": "Prise en charge du SDRA en phase précoce (RFE)",
   "emetteur": "SRLF–SFAR",
   "lien": "https://www.srlf.org/wp-content/uploads/2019/01/20190123_RFE_SDRA.pdf",
-  "questions": 3
+  "questions": 6
  },
  {
   "code": "SEPSIS",
@@ -1181,5 +1181,89 @@
   "emetteur": "SRLF–SFAR",
   "lien": "https://sfar.org/securisation-des-procedures-a-risques-en-reanimation-risque-infectieux-exclu/",
   "questions": 5
+ },
+ {
+  "code": "PNO23",
+  "titre": "Prise en charge du pneumothorax spontané primaire (RFE)",
+  "emetteur": "SPLF–SFMU–SRLF–SFAR–SFCTCV",
+  "lien": "https://doi.org/10.1186/s13613-023-01181-2",
+  "questions": 5
+ },
+ {
+  "code": "CS26",
+  "titre": "Prise en charge du choc cardiogénique de l'adulte (recommandations d'experts)",
+  "emetteur": "SRLF–SFC, avec la SFAR et la SFCTCV",
+  "lien": "https://doi.org/10.1016/j.aicoj.2026.100038",
+  "questions": 4
+ },
+ {
+  "code": "TTM16",
+  "titre": "Contrôle ciblé de la température en réanimation, hors nouveau-nés (RFE)",
+  "emetteur": "SRLF–SFAR",
+  "lien": "https://sfar.org/controle-cible-de-la-temperature-en-reanimation-hors-nouveau-nes/",
+  "questions": 3
+ },
+ {
+  "code": "LATURG18",
+  "titre": "Limitations et arrêts des traitements de suppléance vitale chez l'adulte dans le contexte de l'urgence (RPC)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://doi.org/10.3166/rea-2018-0047",
+  "questions": 2
+ },
+ {
+  "code": "ABORD19",
+  "titre": "Gestion des abords vasculaires en réanimation (RFE)",
+  "emetteur": "SRLF, avec le GFRUP et l’ADARPEF",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 4
+ },
+ {
+  "code": "ACID19",
+  "titre": "Diagnostic et prise en charge de l'acidose métabolique (RFE)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 4
+ },
+ {
+  "code": "INTOX20",
+  "titre": "Prise en charge des intoxications médicamenteuses et par drogues récréatives (RFE)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 5
+ },
+ {
+  "code": "ENC25",
+  "titre": "Prise en charge de l'encéphalopathie aiguë sévère en réanimation (consensus d'experts)",
+  "emetteur": "SRLF",
+  "lien": "https://doi.org/10.1186/s13613-025-01436-0",
+  "questions": 2
+ },
+ {
+  "code": "EER25",
+  "titre": "Épuration extrarénale en réanimation (conférence de consensus)",
+  "emetteur": "SRLF–GFRUP",
+  "lien": "https://doi.org/10.1186/s13613-025-01517-0",
+  "questions": 2
+ },
+ {
+  "code": "DYSP25",
+  "titre": "Prise en charge de la dyspnée aiguë en urgence (RFE)",
+  "emetteur": "SFMU–SRLF",
+  "lien": "https://www.sfmu.org/upload/consensus/RFE_Dyspneee_sfmu_srlf2025.pdf",
+  "questions": 3
+ },
+ {
+  "code": "O2HYP24",
+  "titre": "Oxygénothérapie dans l'insuffisance respiratoire aiguë hypoxémique (conférence de consensus)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://doi.org/10.1186/s13613-024-01367-2",
+  "questions": 2
+ },
+ {
+  "code": "ASTH18",
+  "titre": "Prise en charge de l'exacerbation sévère d'asthme (RFE)",
+  "emetteur": "SFMU–SRLF, avec le GFRUP",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 6
  }
 ]

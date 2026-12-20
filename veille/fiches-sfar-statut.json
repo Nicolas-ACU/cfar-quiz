@@ -50,8 +50,8 @@
   "lien": "https://sfar.org/recommandations-sur-lutilisation-de-lechographie-lors-de-la-mise-en-place-des-acces-vasculaires/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "ABORD19"
  },
  {
   "id": "6543",
@@ -266,8 +266,8 @@
   "lien": "https://sfar.org/correction-de-lacidose-metabolique-en-reanimation/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "ACID19"
  },
  {
   "id": "6823",
@@ -455,8 +455,8 @@
   "lien": "https://sfar.org/infections-liees-aux-catheters-veineux-centraux-en-reanimation-3/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "ABORD19"
  },
  {
   "id": "7017",
@@ -572,8 +572,8 @@
   "lien": "https://sfar.org/epuration-extrarenale-en-reanimation-adulte-et-pediatrique/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "EER25"
  },
  {
   "id": "7074",
@@ -581,8 +581,8 @@
   "lien": "https://sfar.org/correction-de-lacidose-metabolique-en-reanimation-2/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "ACID19"
  },
  {
   "id": "7080",
@@ -590,8 +590,8 @@
   "lien": "https://sfar.org/prise-en-charge-des-crises-dasthme-aigues-graves-de-ladulte-et-de-lenfant-a-lexclusion-du-nourrisson/",
   "type": "RFE",
   "annee": null,
-  "statut": "arb",
-  "par": null
+  "statut": "remp",
+  "par": "ASTH18"
  },
  {
   "id": "7086",
@@ -720,15 +720,6 @@
   "par": null
  },
  {
-  "id": "10504",
-  "titre": "Contrôle ciblé de la température en réanimation (hors nouveau-nés)",
-  "lien": "https://sfar.org/controle-cible-de-la-temperature-en-reanimation-hors-nouveau-nes/",
-  "type": "RFE",
-  "annee": "2016",
-  "statut": "arb",
-  "par": null
- },
- {
   "id": "11339",
   "titre": "Recommandations SNFCP/ ANAP / SFAR sur la Chirurgie ambulatoire en proctologie",
   "lien": "https://sfar.org/recommandations-snfcp-anap-sfar-sur-la-chirurgie-ambulatoire-en-proctologie/",
@@ -835,5 +826,14 @@
   "annee": "2009",
   "statut": "remp",
   "par": "EME18"
+ },
+ {
+  "id": "cs14",
+  "titre": "Prise en charge du choc cardiogénique chez l'adulte (RFE)",
+  "lien": "https://doi.org/10.1007/s13546-014-0915-8",
+  "type": "RFE",
+  "annee": "2014",
+  "statut": "remp",
+  "par": "CS26"
  }
 ]
