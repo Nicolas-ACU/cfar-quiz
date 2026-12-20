@@ -567,15 +567,6 @@
   "par": null
  },
  {
-  "id": "7067",
-  "titre": "Sécurisation des procédures à risques en réanimation : risque infectieux exclu",
-  "lien": "https://sfar.org/securisation-des-procedures-a-risques-en-reanimation-risque-infectieux-exclu/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "7071",
   "titre": "Épuration extrarénale en réanimation adulte et pédiatrique",
   "lien": "https://sfar.org/epuration-extrarenale-en-reanimation-adulte-et-pediatrique/",
@@ -626,7 +617,7 @@
   "lien": "https://sfar.org/delivrance-de-linformation-a-la-personne-sur-son-etat-de-sante/",
   "type": "RFE",
   "annee": null,
-  "statut": "venir",
+  "statut": "hors",
   "par": null
  },
  {
@@ -689,7 +680,7 @@
   "lien": "https://sfar.org/lappareil-danesthesie-et-sa-verification-avant-utilisation/",
   "type": "RFE",
   "annee": null,
-  "statut": "venir",
+  "statut": "hors",
   "par": null
  },
  {
@@ -810,15 +801,6 @@
   "par": null
  },
  {
-  "id": "35391",
-  "titre": "Tenue vestimentaire au bloc opératoire",
-  "lien": "https://sfar.org/tenue-vestimentaire-au-bloc-operatoire/",
-  "type": "RPP",
-  "annee": "2021",
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "36927",
   "titre": "Préconisations pour l'adaptation de l'offre de soins en anesthésie-réanimation dans le contexte de pandémie de COVID-19 / Version Avril 2022",
   "lien": "https://sfar.org/preconisations-pour-ladaptation-de-loffre-de-soins-en-anesthesie-reanimation-dans-le-contexte-de-pandemie-de-covid-19-version-avril-2022/",
@@ -844,5 +826,14 @@
   "annee": "2020",
   "statut": "remp",
   "par": "SRLF-SDRA"
+ },
+ {
+  "id": "eme2009",
+  "titre": "Prise en charge en urgence et en réanimation des états de mal épileptiques de l'adulte et de l'enfant (conférence d'experts)",
+  "lien": "https://sfar.org/prise-en-charge-en-situation-durgence-et-en-reanimation-des-etats-de-mal-epileptiques-de-ladulte-et-de-lenfant-nouveau-ne-exclu/",
+  "type": "RFE",
+  "annee": "2009",
+  "statut": "remp",
+  "par": "EME18"
  }
 ]

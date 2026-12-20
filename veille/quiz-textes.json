@@ -235,7 +235,7 @@
   "titre": "Gestion des anticoagulants pour une procédure invasive programmée (RFE)",
   "emetteur": "GIHP–SFAR et coll.",
   "lien": "https://sfar.org/gestion-des-anticoagulants-pour-une-procedure-invasive-programmee/",
-  "questions": 15
+  "questions": 25
  },
  {
   "code": "TVP24",
@@ -890,282 +890,296 @@
  },
  {
   "code": "AC-CONV",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Crise convulsive périopératoire (hors pédiatrie)",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/crise-convulsive-en-perioperatoire/",
   "questions": 2
  },
  {
   "code": "AC-IO",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Cathéter intra-osseux",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/acc-catheter-intra-osseux/",
   "questions": 2
  },
  {
   "code": "AC-P-BRONCHO",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Bronchospasme en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/bronchospasme/",
   "questions": 2
  },
  {
   "code": "AC-P-VMD",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Ventilation au masque facial difficile chez l'enfant de moins de 8 ans",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/",
   "questions": 2
  },
  {
   "code": "AC-P-IOT",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Intubation difficile non prévue chez l'enfant de moins de 8 ans",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/",
   "questions": 2
  },
  {
   "code": "AC-P-LARYNX",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Laryngospasme en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/laryngospasme-en-pediatrie/",
   "questions": 2
  },
  {
   "code": "AC-P-LAST",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Intoxication aux anesthésiques locaux en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/",
   "questions": 2
  },
  {
   "code": "AC-P-ANA",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Anaphylaxie de grade ≥ II en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/",
   "questions": 2
  },
  {
   "code": "AC-P-HM",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Hyperthermie maligne en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/",
   "questions": 2
  },
  {
   "code": "AC-P-ACR",
-  "emetteur": "CAMR–ADARPEF",
   "titre": "Aide cognitive — Arrêt cardiaque chez l'enfant au bloc opératoire",
+  "emetteur": "CAMR–ADARPEF",
   "lien": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/",
   "questions": 2
  },
  {
   "code": "AC-SSPI-HTA",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Hypotension en SSPI",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/hypotension-en-sspi/",
   "questions": 2
  },
  {
   "code": "AC-SSPI-DX",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Désaturation en SSPI, patient extubé",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/desaturation-en-sspi-patient-extube/",
   "questions": 2
  },
  {
   "code": "AC-SSPI-DI",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Désaturation en SSPI, patient intubé",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/desaturation-en-sspi-patient-intube/",
   "questions": 1
  },
  {
   "code": "AC-R-IOT",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Intubation difficile imprévue en réanimation",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/intubation-difficile-en-reanimation/",
   "questions": 1
  },
  {
   "code": "AC-R-DESAT",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Désaturation brutale inattendue en réanimation (patient ventilé)",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/",
   "questions": 1
  },
  {
   "code": "AC-R-EXTUB",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Extubation accidentelle en réanimation",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/",
   "questions": 1
  },
  {
   "code": "AC-R-ACR",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Arrêt cardiaque en service de réanimation",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/acr-en-reanimation-adulte/",
   "questions": 1
  },
  {
   "code": "AC-CHOC-T",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Choc hémorragique post-traumatique",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/acc-choc-hemorragique-trauma/",
   "questions": 2
  },
  {
   "code": "AC-TR-PRE",
-  "emetteur": "SFAR–SFMU",
   "titre": "Aides cognitives trauma grave en préhospitalier (SFAR–SFMU)",
+  "emetteur": "SFAR–SFMU",
   "lien": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/",
   "questions": 3
  },
  {
   "code": "AC-TR-INTRA",
-  "emetteur": "SFAR–SFMU",
   "titre": "Aides cognitives trauma grave en intrahospitalier (SFAR–SFMU)",
+  "emetteur": "SFAR–SFMU",
   "lien": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/",
   "questions": 2
  },
  {
   "code": "AC-O-ACR",
-  "emetteur": "CAMR–CARO",
   "titre": "Aide cognitive — Arrêt cardiaque maternel",
+  "emetteur": "CAMR–CARO",
   "lien": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/",
   "questions": 2
  },
  {
   "code": "AC-O-NN",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Réanimation du nouveau-né en salle de naissance",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/",
   "questions": 2
  },
  {
   "code": "AC-O-HPP",
-  "emetteur": "CAMR–CARO",
   "titre": "Aide cognitive — Hémorragie du post-partum",
+  "emetteur": "CAMR–CARO",
   "lien": "https://sfar.org/download/hemorragie-du-post-partum/",
   "questions": 2
  },
  {
   "code": "AC-O-EA",
-  "emetteur": "CAMR–CARO",
   "titre": "Aide cognitive — Embolie amniotique",
+  "emetteur": "CAMR–CARO",
   "lien": "https://sfar.org/download/embolie-amniotique/",
   "questions": 2
  },
  {
   "code": "AC-O-ECL",
-  "emetteur": "CAMR–CARO",
   "titre": "Aide cognitive — Éclampsie",
+  "emetteur": "CAMR–CARO",
   "lien": "https://sfar.org/download/eclampsie-2/",
   "questions": 2
  },
  {
   "code": "AC-UVIH-P",
-  "emetteur": "HAS–SFAR",
   "titre": "Aide cognitive — Urgence vitale et arrêt cardiaque pédiatriques en service d'hospitalisation conventionnelle",
+  "emetteur": "HAS–SFAR",
   "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/",
   "questions": 2
  },
  {
   "code": "AC-EIR",
-  "emetteur": "CAMR–SFVTT",
   "titre": "Aide cognitive — Effet indésirable receveur (EIR) transfusionnel",
+  "emetteur": "CAMR–SFVTT",
   "lien": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/",
   "questions": 2
  },
  {
   "code": "AC-R-HTA",
-  "emetteur": "CAMR–SFAR",
   "titre": "Aide cognitive — Hypotension artérielle brutale en réanimation",
+  "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/",
   "questions": 2
  },
  {
   "code": "BRIS",
-  "emetteur": "SFAR",
   "titre": "Bris dentaires périanesthésiques (recommandations d'experts)",
+  "emetteur": "SFAR",
   "lien": "https://sfar.org/bris-dentaires-perianesthesiques/",
   "questions": 5
  },
  {
-  "code": "EME09",
-  "emetteur": "SRLF–SFAR–SFMU et coll.",
-  "titre": "Prise en charge en urgence et en réanimation des états de mal épileptiques de l'adulte et de l'enfant (conférence d'experts)",
-  "lien": "https://sfar.org/prise-en-charge-en-situation-durgence-et-en-reanimation-des-etats-de-mal-epileptiques-de-ladulte-et-de-lenfant-nouveau-ne-exclu/",
-  "questions": 4
- },
- {
   "code": "EPI12",
-  "emetteur": "SFAR",
   "titre": "Examens préinterventionnels systématiques (RFE)",
+  "emetteur": "SFAR",
   "lien": "https://sfar.org/examens-preinterventionnels-systematiques/",
   "questions": 4
  },
  {
   "code": "IOTREA16",
-  "emetteur": "SFAR–SRLF–GFRUP",
   "titre": "Intubation et extubation du patient de réanimation (RFE)",
+  "emetteur": "SFAR–SRLF–GFRUP",
   "lien": "https://sfar.org/intubation-et-extubation-du-patient-de-reanimation/",
   "questions": 4
  },
  {
   "code": "LAT25",
-  "emetteur": "SFAR–SOFMER",
   "titre": "Décisions de limitation et d'arrêt des traitements (LAT) en soins critiques de l'adulte (RFE)",
+  "emetteur": "SFAR–SOFMER",
   "lien": "https://sfar.org/decisions-de-limitation-et-darret-de-traitements-lat-en-soins-critiques-de-ladulte/",
   "questions": 3
  },
  {
   "code": "PANC21",
-  "emetteur": "SFAR et coll.",
   "titre": "Pancréatite aiguë grave du patient adulte en soins critiques (RFE)",
+  "emetteur": "SFAR et coll.",
   "lien": "https://sfar.org/pancreatite-aigue-grave-du-patient-adulte-en-soins-critiques/",
   "questions": 3
  },
  {
   "code": "PERT16",
-  "emetteur": "SFAR–SRLF",
   "titre": "Pertinence de la prescription des examens biologiques et de la radiographie thoracique en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF",
   "lien": "https://sfar.org/pertinence-de-la-prescription-des-examens-biologiques-et-de-la-radiographie-thoracique-en-reanimation/",
   "questions": 4
  },
  {
   "code": "PLYO20",
-  "emetteur": "SFAR et coll.",
   "titre": "Indications de transfusion de plasma lyophilisé (PLYO) en choc hémorragique ou à risque de transfusion massive, en milieu civil (RPP)",
+  "emetteur": "SFAR et coll.",
   "lien": "https://sfar.org/indications-de-transfusion-de-plasmas-lyophilises-plyo-chez-un-patient-en-choc-hemorragique-ou-a-risque-de-transfusion-massive-en-milieu-civil/",
   "questions": 3
  },
  {
   "code": "SIMU19",
-  "emetteur": "SRLF–SFAR–SFMU–SOFRASIMS",
   "titre": "Intérêts de l'apprentissage par simulation en soins critiques (RPP)",
+  "emetteur": "SRLF–SFAR–SFMU–SOFRASIMS",
   "lien": "https://sfar.org/interets-de-lapprentissage-par-simulation-en-soins-critiques/",
   "questions": 3
  },
  {
   "code": "THOR15",
-  "emetteur": "SFAR–SFMU et coll.",
   "titre": "Traumatisme thoracique : prise en charge des 48 premières heures (RFE)",
+  "emetteur": "SFAR–SFMU et coll.",
   "lien": "https://sfar.org/traumatisme-thoracique-prise-en-charge-des-48-premieres-heures/",
   "questions": 5
  },
  {
   "code": "TIH11",
-  "emetteur": "SRLF–SFAR–SFMU",
   "titre": "Transport intrahospitalier des patients à risque vital, nouveau-né exclu (RFE)",
+  "emetteur": "SRLF–SFAR–SFMU",
   "lien": "https://sfar.org/transport-intrahospitalier-des-patients-a-risque-vital-nouveau-ne-exclu/",
   "questions": 5
  },
  {
   "code": "TRACH17",
-  "emetteur": "SFAR–SRLF–SFORL",
   "titre": "Trachéotomie en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF–SFORL",
   "lien": "https://sfar.org/tracheotomie-en-reanimation/",
   "questions": 3
+ },
+ {
+  "code": "EME18",
+  "titre": "Prise en charge des états de mal épileptiques en préhospitalier, en structure d'urgence et en réanimation dans les 48 premières heures (RFE)",
+  "emetteur": "SRLF–SFMU, avec le GFRUP",
+  "lien": "https://hal-u-picardie.archives-ouvertes.fr/hal-03601064",
+  "questions": 11
+ },
+ {
+  "code": "TENUE21",
+  "titre": "Tenue vestimentaire au bloc opératoire (RPP)",
+  "emetteur": "SFAR–SF2H",
+  "lien": "https://sfar.org/tenue-vestimentaire-au-bloc-operatoire/",
+  "questions": 5
+ },
+ {
+  "code": "SECREA08",
+  "titre": "Sécurisation des procédures à risques en réanimation (recommandations d'experts)",
+  "emetteur": "SRLF–SFAR",
+  "lien": "https://sfar.org/securisation-des-procedures-a-risques-en-reanimation-risque-infectieux-exclu/",
+  "questions": 5
  }
 ]
