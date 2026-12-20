@@ -108,15 +108,6 @@
   "par": "DPO16"
  },
  {
-  "id": "6572",
-  "titre": "Transport intrahospitalier des patients à risque vital (nouveau-né exclu)",
-  "lien": "https://sfar.org/transport-intrahospitalier-des-patients-a-risque-vital-nouveau-ne-exclu/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "6575",
   "titre": "Réactualisation de la conférence d'experts sur l'intubation difficile",
   "lien": "https://sfar.org/reactualisation-de-la-conference-dexperts-sur-lintubation-difficile/",
@@ -124,15 +115,6 @@
   "annee": null,
   "statut": "remp",
   "par": "VA26"
- },
- {
-  "id": "6579",
-  "titre": "Bris dentaires périanesthésiques",
-  "lien": "https://sfar.org/bris-dentaires-perianesthesiques/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
-  "par": null
  },
  {
   "id": "6654",
@@ -177,15 +159,6 @@
   "type": "RFE",
   "annee": null,
   "statut": "arb",
-  "par": null
- },
- {
-  "id": "6702",
-  "titre": "Examens préinterventionnels systématiques",
-  "lien": "https://sfar.org/examens-preinterventionnels-systematiques/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
   "par": null
  },
  {
@@ -348,15 +321,6 @@
   "type": "RFE",
   "annee": null,
   "statut": "arb",
-  "par": null
- },
- {
-  "id": "6862",
-  "titre": "Prise en charge en situation d'urgence et en réanimation des états de mal épileptiques de l'adulte et de l'enfant (nouveau-né exclu).",
-  "lien": "https://sfar.org/prise-en-charge-en-situation-durgence-et-en-reanimation-des-etats-de-mal-epileptiques-de-ladulte-et-de-lenfant-nouveau-ne-exclu/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
   "par": null
  },
  {
@@ -639,15 +603,6 @@
   "par": null
  },
  {
-  "id": "7083",
-  "titre": "Traumatisme thoracique : prise en charge des 48 premieres heures",
-  "lien": "https://sfar.org/traumatisme-thoracique-prise-en-charge-des-48-premieres-heures/",
-  "type": "RFE",
-  "annee": null,
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "7086",
   "titre": "Ventilation Non Invasive au cours de l'insuffisance respiratoire aiguë (nouveau-né exclu)",
   "lien": "https://sfar.org/ventilation-non-invasive%e2%80%a8au-cours-de-linsuffisance-respiratoire-aigue-nouveau-ne-exclu/",
@@ -792,15 +747,6 @@
   "par": null
  },
  {
-  "id": "11791",
-  "titre": "Intubation et extubation du patient de réanimation",
-  "lien": "https://sfar.org/intubation-et-extubation-du-patient-de-reanimation/",
-  "type": "RFE",
-  "annee": "2016",
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "12699",
   "titre": "Préconisations 2016 Prévention des erreurs médicamenteuses en A-R",
   "lien": "https://sfar.org/preconisations-2016-prevention-des-erreurs-medicamenteuses-en-a-r/",
@@ -817,24 +763,6 @@
   "annee": "2016",
   "statut": "remp",
   "par": "VA26"
- },
- {
-  "id": "13820",
-  "titre": "Pertinence de la prescription des examens biologiques et de la radiographie thoracique en réanimation",
-  "lien": "https://sfar.org/pertinence-de-la-prescription-des-examens-biologiques-et-de-la-radiographie-thoracique-en-reanimation/",
-  "type": "RFE",
-  "annee": "2017",
-  "statut": "venir",
-  "par": null
- },
- {
-  "id": "13827",
-  "titre": "Trachéotomie en réanimation",
-  "lien": "https://sfar.org/tracheotomie-en-reanimation/",
-  "type": "RFE",
-  "annee": "2017",
-  "statut": "venir",
-  "par": null
  },
  {
   "id": "16645",
@@ -882,37 +810,10 @@
   "par": null
  },
  {
-  "id": "23252",
-  "titre": "Intérêts de l'apprentissage par simulation en soins critiques",
-  "lien": "https://sfar.org/interets-de-lapprentissage-par-simulation-en-soins-critiques/",
-  "type": "RFE",
-  "annee": "2019",
-  "statut": "venir",
-  "par": null
- },
- {
-  "id": "30311",
-  "titre": "Indications de transfusion de plasmas lyophilisés (PLYO) chez un patient en choc hémorragique ou à risque de transfusion massive en milieu civil",
-  "lien": "https://sfar.org/indications-de-transfusion-de-plasmas-lyophilises-plyo-chez-un-patient-en-choc-hemorragique-ou-a-risque-de-transfusion-massive-en-milieu-civil/",
-  "type": "RPP",
-  "annee": "2020",
-  "statut": "venir",
-  "par": null
- },
- {
   "id": "35391",
   "titre": "Tenue vestimentaire au bloc opératoire",
   "lien": "https://sfar.org/tenue-vestimentaire-au-bloc-operatoire/",
   "type": "RPP",
-  "annee": "2021",
-  "statut": "venir",
-  "par": null
- },
- {
-  "id": "35409",
-  "titre": "Pancréatite aigüe grave du patient adulte en soins critiques",
-  "lien": "https://sfar.org/pancreatite-aigue-grave-du-patient-adulte-en-soins-critiques/",
-  "type": "RFE",
   "annee": "2021",
   "statut": "venir",
   "par": null
@@ -924,15 +825,6 @@
   "type": "RPP",
   "annee": "2022",
   "statut": "hors",
-  "par": null
- },
- {
-  "id": "123088",
-  "titre": "Décisions de limitation et d'arrêt de traitements (LAT) en soins critiques de l'adulte",
-  "lien": "https://sfar.org/decisions-de-limitation-et-darret-de-traitements-lat-en-soins-critiques-de-ladulte/",
-  "type": "RFE",
-  "annee": "2025",
-  "statut": "venir",
   "par": null
  },
  {
