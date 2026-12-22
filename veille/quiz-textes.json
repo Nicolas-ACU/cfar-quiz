@@ -11,7 +11,7 @@
   "titre": "Gestion des risques, EIAS et EIGS (décret n° 2016-1606)",
   "emetteur": "HAS",
   "lien": "https://www.has-sante.fr/jcms/c_2787338/fr/declarer-les-evenements-indesirables-graves-associes-aux-soins-eigs",
-  "questions": 5
+  "questions": 6
  },
  {
   "code": "HAS-SAED",
@@ -39,14 +39,14 @@
   "titre": "Transfusion de globules rouges homologues : produits, indications, alternatives",
   "emetteur": "HAS–ANSM",
   "lien": "https://www.has-sante.fr/jcms/c_1349939/fr/transfusions-de-globules-rouges-homologues-produits-indications-alternatives",
-  "questions": 9
+  "questions": 6
  },
  {
   "code": "SFAR-ABP",
   "titre": "Antibioprophylaxie en chirurgie et médecine interventionnelle, adulte et enfant (RFE)",
   "emetteur": "SFAR–SPILF et coll.",
   "lien": "https://sfar.org/antibioprophylaxie-en-chirurgie-et-medecine-interventionnelle/",
-  "questions": 13
+  "questions": 12
  },
  {
   "code": "SFAR-CURA",
@@ -71,7 +71,7 @@
  },
  {
   "code": "SFAR-ETIQ",
-  "titre": "Étiquetage des seringues en anesthésie (code couleur ISO 26825)",
+  "titre": "Étiquetage des seringues en anesthésie : code couleur ISO 26825 (RPP SFAR–SFPC 2024, R1.6.1)",
   "emetteur": "SFAR",
   "lien": "https://sfar.org",
   "questions": 2
@@ -99,17 +99,10 @@
  },
  {
   "code": "SEPSIS",
-  "titre": "Surviving Sepsis Campaign",
-  "emetteur": "SCCM–ESICM, relayé par la SRLF",
-  "lien": "https://www.srlf.org",
-  "questions": 3
- },
- {
-  "code": "ERC-AC",
-  "titre": "Réanimation de l'arrêt cardiaque et soins post-réanimation",
-  "emetteur": "ERC–ESICM",
-  "lien": "https://www.srlf.org",
-  "questions": 0
+  "titre": "Surviving Sepsis Campaign : international guidelines for management of sepsis and septic shock 2026",
+  "emetteur": "SCCM–ESICM",
+  "lien": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+  "questions": 11
  },
  {
   "code": "CNGOF-HPP",
@@ -158,7 +151,7 @@
   "titre": "Debriefing n° 3 — Anesthésiques locaux : infiltration et toxicité systémique ; NVPO",
   "emetteur": "CFAR — N. Blanchard",
   "lien": "https://www.cfar.org",
-  "questions": 10
+  "questions": 9
  },
  {
   "code": "DEB4",
@@ -214,7 +207,7 @@
   "titre": "Prévention des erreurs médicamenteuses en anesthésie-réanimation (RPP)",
   "emetteur": "SFAR–SFPC",
   "lien": "https://sfar.org/prevention-des-erreurs-medicamenteuses-en-anesthesie-reanimation/",
-  "questions": 10
+  "questions": 12
  },
  {
   "code": "MAT25",
@@ -267,7 +260,7 @@
  },
  {
   "code": "UV23",
-  "titre": "Gestion des urgences vitales dans l'enceinte de l'établissement — fiche pédagogique (critère 3.6-05)",
+  "titre": "Gestion des urgences vitales dans l'enceinte de l'établissement — fiche pédagogique (critère 2.2-12, ex-3.6-05)",
   "emetteur": "HAS — certification",
   "lien": "https://www.has-sante.fr",
   "questions": 2
@@ -473,7 +466,7 @@
   "titre": "Aide cognitive — Arrêt cardiaque sur asystolie au bloc opératoire",
   "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/",
-  "questions": 4
+  "questions": 3
  },
  {
   "code": "AC-ACR-FV",
@@ -494,7 +487,7 @@
   "titre": "Aide cognitive — Intoxication aux anesthésiques locaux chez l'adulte",
   "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/",
-  "questions": 4
+  "questions": 5
  },
  {
   "code": "AC-REVEIL",
@@ -669,7 +662,7 @@
   "titre": "Réhabilitation améliorée après arthroplastie de hanche et de genou (RFE)",
   "emetteur": "SFAR–SOFCOT",
   "lien": "https://sfar.org/rehabilitation-amelioree-chirurgie-orthopedique-lourde-membre-inferieur/",
-  "questions": 4
+  "questions": 3
  },
  {
   "code": "RACLO19",
@@ -753,7 +746,7 @@
   "titre": "Réanimation cardiopulmonaire spécialisée de l'adulte (ALS)",
   "emetteur": "ERC",
   "lien": "https://www.erc.edu/media/vedoa2ga/gl2025-05-als-e.pdf",
-  "questions": 9
+  "questions": 10
  },
  {
   "code": "ERC25-BLS",
@@ -767,14 +760,14 @@
   "titre": "Réanimation pédiatrique (PLS)",
   "emetteur": "ERC",
   "lien": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english/",
-  "questions": 2
+  "questions": 3
  },
  {
   "code": "ERC25-NLS",
   "titre": "Réanimation du nouveau-né et aide à la transition à la naissance (NLS)",
   "emetteur": "ERC",
   "lien": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english/",
-  "questions": 4
+  "questions": 7
  },
  {
   "code": "ERC25-FA",
@@ -786,7 +779,7 @@
  {
   "code": "AC25FR",
   "titre": "L'arrêt cardiaque en France en 2025 (synthèse des recommandations ERC 2025)",
-  "emetteur": "Synthèse française (auteur à préciser)",
+  "emetteur": "CFRC (Dr D. Thiercelin)",
   "lien": "https://cprguidelines.eu",
   "questions": 4
  },
@@ -795,7 +788,7 @@
   "titre": "Gestion du capital sanguin en pré, per et postopératoire et en obstétrique (RBP)",
   "emetteur": "HAS",
   "lien": "https://www.has-sante.fr/jcms/p_3193968/fr/gestion-du-capital-sanguin-en-pre-per-et-post-operatoire-et-en-obstetrique",
-  "questions": 7
+  "questions": 10
  },
  {
   "code": "HPP15",
@@ -1036,13 +1029,6 @@
   "questions": 2
  },
  {
-  "code": "AC-O-NN",
-  "titre": "Aide cognitive — Réanimation du nouveau-né en salle de naissance",
-  "emetteur": "CAMR–SFAR",
-  "lien": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/",
-  "questions": 2
- },
- {
   "code": "AC-O-HPP",
   "titre": "Aide cognitive — Hémorragie du post-partum",
   "emetteur": "CAMR–CARO",
@@ -1265,5 +1251,96 @@
   "emetteur": "SFMU–SRLF, avec le GFRUP",
   "lien": "https://www.srlf.org/article/referentiels",
   "questions": 6
+ },
+ {
+  "code": "DEB7",
+  "titre": "Debriefing n° 7 — DAI et stimulateurs : les pièges",
+  "emetteur": "CFAR",
+  "lien": "https://www.cfar.org",
+  "questions": 6
+ },
+ {
+  "code": "ERC25-SPE",
+  "titre": "Arrêt cardiaque en circonstances particulières (ERC 2025)",
+  "emetteur": "ERC",
+  "lien": "https://cprguidelines.eu",
+  "questions": 9
+ },
+ {
+  "code": "FSP-CURARES",
+  "titre": "Flash sécurité patient « Le stockage des curares »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-KCL",
+  "titre": "Flash sécurité patient « Accidents liés à un médicament à risque : le potassium »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-CVC",
+  "titre": "Flash sécurité patient « Cathéter veineux central et embolie gazeuse »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3468279/fr/flash-securite-patient-catheter-veineux-central-et-embolie-gazeuse-il-suffit-d-une-bulle-et-tout-bascule",
+  "questions": 1
+ },
+ {
+  "code": "FSP-ALR",
+  "titre": "Flash sécurité patient « Erreur de côté lors d'une anesthésie locorégionale »",
+  "emetteur": "HAS–CFAR",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-TUNNEL",
+  "titre": "Flash sécurité patient « Effet tunnel en santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-FATIGUE",
+  "titre": "Flash sécurité patient « Fatigue des professionnels de santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-MATERIEL",
+  "titre": "Flash sécurité patient « Oubli de matériel chirurgical et infections associées aux soins »",
+  "emetteur": "HAS",
+  "lien": "https://has-sante.fr/jcms/p_3552083/fr/flash-securite-patient-oubli-de-materiel-chirurgical-et-infections-associees-aux-soins-les-bons-comptes-font-les-bons-soins",
+  "questions": 1
+ },
+ {
+  "code": "FSP-LANGUE",
+  "titre": "Flash sécurité patient « Barrières linguistiques en santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-FER",
+  "titre": "Flash sécurité patient « Fers injectables »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-TRACHEO",
+  "titre": "Flash sécurité patient « Patient trachéotomisé en soins critiques »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-LIDO",
+  "titre": "Flash sécurité patient « Never events : lidocaïne et colchicine »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
  }
 ]
