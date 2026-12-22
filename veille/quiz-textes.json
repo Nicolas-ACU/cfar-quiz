@@ -46,7 +46,7 @@
   "titre": "Antibioprophylaxie en chirurgie et médecine interventionnelle, adulte et enfant (RFE)",
   "emetteur": "SFAR–SPILF et coll.",
   "lien": "https://sfar.org/antibioprophylaxie-en-chirurgie-et-medecine-interventionnelle/",
-  "questions": 12
+  "questions": 13
  },
  {
   "code": "SFAR-CURA",
@@ -823,7 +823,7 @@
   "titre": "SSP « Bistouri électrique et stimulateurs ou défibrillateurs cardiaques implantés »",
   "emetteur": "CFAR–HAS",
   "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2018-11/3__ssp_be_fiche_cfar_stim_card.pdf",
-  "questions": 3
+  "questions": 4
  },
  {
   "code": "SSP-COOP",
@@ -1257,7 +1257,7 @@
   "titre": "Debriefing n° 7 — DAI et stimulateurs : les pièges",
   "emetteur": "CFAR",
   "lien": "https://www.cfar.org",
-  "questions": 6
+  "questions": 8
  },
  {
   "code": "ERC25-SPE",
