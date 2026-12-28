@@ -494,7 +494,7 @@
   "titre": "Aide cognitive — Retard de réveil chez l'adulte",
   "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/",
-  "questions": 4
+  "questions": 7
  },
  {
   "code": "AC-BRADY",
@@ -1068,7 +1068,7 @@
   "titre": "Aide cognitive — Hypotension artérielle brutale en réanimation",
   "emetteur": "CAMR–SFAR",
   "lien": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/",
-  "questions": 2
+  "questions": 6
  },
  {
   "code": "BRIS",
@@ -1324,10 +1324,10 @@
  },
  {
   "code": "FSP-FER",
-  "titre": "Flash sécurité patient « Fers injectables »",
+  "titre": "Flash sécurité patient « Fers injectables. Ce n'est pas une mince affaire ! »",
   "emetteur": "HAS",
   "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
-  "questions": 1
+  "questions": 3
  },
  {
   "code": "FSP-TRACHEO",
@@ -1342,5 +1342,19 @@
   "emetteur": "HAS",
   "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
   "questions": 1
+ },
+ {
+  "code": "FSP-POLYT",
+  "titre": "Flash sécurité patient « Prise en charge des patients polytraumatisés. Quand un parcours s'enraye, l'organisation déraille ! »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 3
+ },
+ {
+  "code": "FSP-INFDIG",
+  "titre": "Flash sécurité patient « Complications infectieuses en chirurgie digestive. Repérer, partager, agir sans tarder »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 2
  }
 ]
