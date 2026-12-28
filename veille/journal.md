@@ -1,3 +1,4 @@
 - 2026-12-09 : veille initialisée, 163 fiches RFE/RPP relevées.
 - 2026-12-19 : 2 changement(s).
 - 2026-12-21 : site de la SFAR injoignable (URLError : timed out) ; relevé précédent conservé, nouvel essai lundi prochain.
+- 2026-12-28 : aucun changement (163 fiches).
