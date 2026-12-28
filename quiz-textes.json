@@ -1,0 +1,1360 @@
+[
+ {
+  "code": "HAS-CL",
+  "titre": "Check-list « Sécurité du patient au bloc opératoire »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/c_1518984",
+  "questions": 3
+ },
+ {
+  "code": "HAS-GDR",
+  "titre": "Gestion des risques, EIAS et EIGS (décret n° 2016-1606)",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/c_2787338/fr/declarer-les-evenements-indesirables-graves-associes-aux-soins-eigs",
+  "questions": 6
+ },
+ {
+  "code": "HAS-SAED",
+  "titre": "SAED : un guide pour faciliter la communication entre professionnels",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/c_1776178/fr/saed-un-guide-pour-faciliter-la-communication-entre-professionnels-de-sante",
+  "questions": 2
+ },
+ {
+  "code": "FSP-DOSE",
+  "titre": "Flash sécurité patient « Calcul de doses médicamenteuses. La règle de trois doit rester la règle »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2022-01/spa_205_flash_calcul_doses_cd_2021_12_16_v1.pdf",
+  "questions": 2
+ },
+ {
+  "code": "FSP-SNG",
+  "titre": "Flash sécurité patient « Changement de sonde naso-gastrique »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3367515/fr/flash-securite-patient-changement-de-sonde-naso-gastrique-une-mauvaise-position-et-c-est-la-reanimation",
+  "questions": 1
+ },
+ {
+  "code": "HAS-TRANSF",
+  "titre": "Transfusion de globules rouges homologues : produits, indications, alternatives",
+  "emetteur": "HAS–ANSM",
+  "lien": "https://www.has-sante.fr/jcms/c_1349939/fr/transfusions-de-globules-rouges-homologues-produits-indications-alternatives",
+  "questions": 6
+ },
+ {
+  "code": "SFAR-ABP",
+  "titre": "Antibioprophylaxie en chirurgie et médecine interventionnelle, adulte et enfant (RFE)",
+  "emetteur": "SFAR–SPILF et coll.",
+  "lien": "https://sfar.org/antibioprophylaxie-en-chirurgie-et-medecine-interventionnelle/",
+  "questions": 13
+ },
+ {
+  "code": "SFAR-CURA",
+  "titre": "Curarisation et décurarisation en anesthésie (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/curarisation-et-decurarisation-en-anesthesie/",
+  "questions": 10
+ },
+ {
+  "code": "SFAR-HYPO",
+  "titre": "Prévention de l'hypothermie peropératoire (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/prevention-de-lhypothermie-peroperatoire-accidentelle-au-bloc-operatoire-chez-ladulte/",
+  "questions": 5
+ },
+ {
+  "code": "SFAR-NVPO",
+  "titre": "Prise en charge des nausées et vomissements postopératoires (conférence d'experts)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/prise-en-charge-des-nausees-et-vomissements-postoperatoires/",
+  "questions": 6
+ },
+ {
+  "code": "SFAR-ETIQ",
+  "titre": "Étiquetage des seringues en anesthésie : code couleur ISO 26825 (RPP SFAR–SFPC 2024, R1.6.1)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org",
+  "questions": 2
+ },
+ {
+  "code": "SFAR-HM",
+  "titre": "Prise en charge de l'hyperthermie maligne (RPP, actualisation)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/prise-en-charge-de-lhyperthermie-maligne/",
+  "questions": 7
+ },
+ {
+  "code": "JEUNE",
+  "titre": "Jeûne préopératoire (adulte 2011 ; enfant 2022)",
+  "emetteur": "ESAIC, relayé par la SFAR",
+  "lien": "https://sfar.org",
+  "questions": 3
+ },
+ {
+  "code": "SRLF-SDRA",
+  "titre": "Prise en charge du SDRA en phase précoce (RFE)",
+  "emetteur": "SRLF–SFAR",
+  "lien": "https://www.srlf.org/wp-content/uploads/2019/01/20190123_RFE_SDRA.pdf",
+  "questions": 6
+ },
+ {
+  "code": "SEPSIS",
+  "titre": "Surviving Sepsis Campaign : international guidelines for management of sepsis and septic shock 2026",
+  "emetteur": "SCCM–ESICM",
+  "lien": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+  "questions": 11
+ },
+ {
+  "code": "CNGOF-HPP",
+  "titre": "Les hémorragies du post-partum (RPC, texte court)",
+  "emetteur": "CNGOF",
+  "lien": "https://cngof.fr",
+  "questions": 11
+ },
+ {
+  "code": "VA26",
+  "titre": "Prise en charge des voies aériennes de l'adulte au bloc opératoire (RBP labellisée HAS)",
+  "emetteur": "SFAR–HAS (CARORL, CARO, FHS, SFORL)",
+  "lien": "https://sfar.org/prise-en-charge-des-voies-aeriennes-de-ladulte-au-bloc-operatoire/",
+  "questions": 21
+ },
+ {
+  "code": "ACAR-VA",
+  "titre": "Aides cognitives voies aériennes : algorithmes, intubation difficile en apnée, intubation en VS, cricothyroïdotomie SMS, certificat",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://www.has-sante.fr/jcms/p_3954016",
+  "questions": 22
+ },
+ {
+  "code": "BRIEF-VA",
+  "titre": "Aides cognitives au briefing et au debriefing — gestion des voies aériennes",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://www.has-sante.fr/jcms/p_3954016",
+  "questions": 4
+ },
+ {
+  "code": "DEB1",
+  "titre": "Debriefing n° 1 — Risque en anesthésie, périodes de vulnérabilité, mémorisation peropératoire",
+  "emetteur": "CFAR — N. Blanchard, C. Decoene, D. Gouraud, G. Jurkolow, V. Proust",
+  "lien": "https://www.cfar.org",
+  "questions": 11
+ },
+ {
+  "code": "DEB2",
+  "titre": "Debriefing n° 2 — EIGS, check-list au bloc opératoire et No Go",
+  "emetteur": "CFAR — N. Blanchard",
+  "lien": "https://www.cfar.org",
+  "questions": 8
+ },
+ {
+  "code": "DEB3",
+  "titre": "Debriefing n° 3 — Anesthésiques locaux : infiltration et toxicité systémique ; NVPO",
+  "emetteur": "CFAR — N. Blanchard",
+  "lien": "https://www.cfar.org",
+  "questions": 9
+ },
+ {
+  "code": "DEB4",
+  "titre": "Debriefing n° 4 — Erreurs médicamenteuses (référentiel SFAR–SFPC 2024)",
+  "emetteur": "CFAR — N. Blanchard",
+  "lien": "https://www.cfar.org",
+  "questions": 9
+ },
+ {
+  "code": "DEB5",
+  "titre": "Debriefing n° 5 — Maladie de Widal (AERD) ; fracture du col fémoral",
+  "emetteur": "CFAR — N. Blanchard",
+  "lien": "https://www.cfar.org",
+  "questions": 9
+ },
+ {
+  "code": "DEB6",
+  "titre": "Debriefing n° 6 — Gliflozines et acidocétose euglycémique",
+  "emetteur": "CFAR — N. Blanchard, C. Decoene, D. Gouraud, G. Jurkolow, V. Proust",
+  "lien": "https://www.cfar.org",
+  "questions": 12
+ },
+ {
+  "code": "HEMO24",
+  "titre": "Optimisation hémodynamique périopératoire — adulte, dont obstétrique (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/optimisation-hemodynamique-perioperatoire-adulte-dont-obstetrique/",
+  "questions": 9
+ },
+ {
+  "code": "HEMOPED24",
+  "titre": "Optimisation hémodynamique périopératoire — pédiatrie (RPP)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/optimisation-hemodynamique-perioperatoire-pediatrie/",
+  "questions": 3
+ },
+ {
+  "code": "IOT25",
+  "titre": "Intubation trachéale en urgence de l'adulte, hors bloc opératoire et hors soins critiques (RFE)",
+  "emetteur": "SFAR–SFMU",
+  "lien": "https://sfar.org/intubation-en-urgence-dun-adulte-hors-bloc-operatoire-et-hors-unite-des-soins-critiques/",
+  "questions": 13
+ },
+ {
+  "code": "DIAB25",
+  "titre": "Prise en charge du patient diabétique en périopératoire — fiches simplifiées",
+  "emetteur": "SFAR–SFD",
+  "lien": "https://sfar.org/wp-content/uploads/2025/10/Fiches-simplifiees-PEC-diabetique-01102025.pdf",
+  "questions": 9
+ },
+ {
+  "code": "EM24",
+  "titre": "Prévention des erreurs médicamenteuses en anesthésie-réanimation (RPP)",
+  "emetteur": "SFAR–SFPC",
+  "lien": "https://sfar.org/prevention-des-erreurs-medicamenteuses-en-anesthesie-reanimation/",
+  "questions": 12
+ },
+ {
+  "code": "MAT25",
+  "titre": "Prévention des erreurs d'injections médicamenteuses en maternité",
+  "emetteur": "CARO (Anesth Reanim)",
+  "lien": "https://sfar.org",
+  "questions": 2
+ },
+ {
+  "code": "ALL25",
+  "titre": "Diagnostic et prise en charge des réactions d'hypersensibilité immédiate périopératoires (RFE)",
+  "emetteur": "SFAR–SFA",
+  "lien": "https://sfar.org/diagnostic-et-prise-en-charge-des-reactions-dhypersensibilite-immediate-perioperatoires/",
+  "questions": 20
+ },
+ {
+  "code": "ACO26",
+  "titre": "Gestion des anticoagulants pour une procédure invasive programmée (RFE)",
+  "emetteur": "GIHP–SFAR et coll.",
+  "lien": "https://sfar.org/gestion-des-anticoagulants-pour-une-procedure-invasive-programmee/",
+  "questions": 25
+ },
+ {
+  "code": "TVP24",
+  "titre": "Prévention de la maladie thromboembolique veineuse périopératoire (RFE)",
+  "emetteur": "GIHP–SFAR–SFTH–SFMV",
+  "lien": "https://sfar.org/prevention-de-la-maladie-thromboembolique-veineuse-peri-operatoire/",
+  "questions": 10
+ },
+ {
+  "code": "POP22",
+  "titre": "Programme d'optimisation périopératoire du patient adulte (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/programme-doptimisation-perioperatoire-du-patient-adulte/",
+  "questions": 10
+ },
+ {
+  "code": "SEPSIS25",
+  "titre": "Prise en charge du sepsis du nouveau-né, de l'enfant et de l'adulte : parcours de soins intégré (RBP)",
+  "emetteur": "HAS",
+  "lien": "https://sfar.org/prise-en-charge-du-sepsis-du-nouveau-ne-de-lenfant-et-de-ladulte-has-2025/",
+  "questions": 13
+ },
+ {
+  "code": "UVIH26",
+  "titre": "Organisation de la prise en charge des urgences vitales intrahospitalières (RBP labellisée)",
+  "emetteur": "SFAR–SFMU–SRLF–HAS",
+  "lien": "https://sfar.org/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres/",
+  "questions": 10
+ },
+ {
+  "code": "UV23",
+  "titre": "Gestion des urgences vitales dans l'enceinte de l'établissement — fiche pédagogique (critère 2.2-12, ex-3.6-05)",
+  "emetteur": "HAS — certification",
+  "lien": "https://www.has-sante.fr",
+  "questions": 2
+ },
+ {
+  "code": "FSP-REPROG",
+  "titre": "Flash sécurité patient « Reprogrammation au bloc opératoire. Reporter sans jamais improviser »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2026-02/fsp_reprogrammation_au_bloc_operatoire.pdf",
+  "questions": 3
+ },
+ {
+  "code": "IT20",
+  "titre": "Interruption de tâche lors des activités anesthésiques au bloc opératoire et en SSPI (guide)",
+  "emetteur": "HAS–SFAR–CFAR",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2020-04/guide_it_anesthesie_vd.pdf",
+  "questions": 3
+ },
+ {
+  "code": "INTERIM25",
+  "titre": "EIGS en lien avec le personnel non permanent : analyse de la base nationale",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3638545/fr/analyse-des-declarations-de-la-base-nationale-des-evenements-indesirables-graves-associes-aux-soins-eigs-en-lien-avec-le-personnel-non-permanent",
+  "questions": 2
+ },
+ {
+  "code": "ECBU26",
+  "titre": "Place de l'ECBU avant une prise en charge urologique chez l'adulte (synthèse)",
+  "emetteur": "AFU (CPP-AFU, CIAFU)",
+  "lien": "https://www.urofrance.org",
+  "questions": 3
+ },
+ {
+  "code": "APM25",
+  "titre": "Douleur de l'accouchement : analgésie périmédullaire et alternatives médicamenteuses (RBP)",
+  "emetteur": "HAS–CNGOF–SFAR–CARO",
+  "lien": "https://sfar.org/prise-en-charge-de-la-douleur-de-laccouchement-analgesie-perimedullaire-et-alternatives-medicamenteuses/",
+  "questions": 11
+ },
+ {
+  "code": "SEDURG26",
+  "titre": "Sédation procédurale en structure de médecine d'urgence (RFE)",
+  "emetteur": "SFMU–SFAR",
+  "lien": "https://sfar.org/sedation-procedurale-en-structure-de-medecine-durgence/",
+  "questions": 9
+ },
+ {
+  "code": "IIA26",
+  "titre": "Prise en charge des infections intra-abdominales (RFE)",
+  "emetteur": "SFAR et sociétés de chirurgie digestive",
+  "lien": "https://sfar.org/prise-en-charge-therapeutique-des-infections-intra-abdominales-de-ladulte/",
+  "questions": 12
+ },
+ {
+  "code": "ALRPED26",
+  "titre": "Anesthésie locorégionale en chirurgie pédiatrique (RFE)",
+  "emetteur": "SFAR–ADARPEF",
+  "lien": "https://sfar.org/anesthesie-locoregionale-en-chirurgie-pediatrique/",
+  "questions": 9
+ },
+ {
+  "code": "NUT26",
+  "titre": "Nutrition clinique de l'adulte en contexte périopératoire et en soins critiques (RFE labellisée)",
+  "emetteur": "SFAR–SFNCM–HAS",
+  "lien": "https://sfar.org/nutrition-clinique-de-ladulte-en-contexte-perioperatoire-et-en-soins-critiques/",
+  "questions": 9
+ },
+ {
+  "code": "HEPAT25",
+  "titre": "Prise en charge périopératoire de l'adulte lors d'une résection hépatique (RBP)",
+  "emetteur": "SFAR–AFEF–ACHBPT–HAS",
+  "lien": "https://sfar.org/prise-en-charge-peri-operatoire-du-patient-adulte-lors-dune-resection-hepatique/",
+  "questions": 9
+ },
+ {
+  "code": "TCE",
+  "titre": "Traumatismes cranio-encéphaliques nécessitant une craniotomie en urgence (RPP)",
+  "emetteur": "SFNC, ANARLF, SFAR et coll.",
+  "lien": "https://sfar.org/prise-en-charge-neurochirurgicales-des-traumatismes-cranio-encephaliques-de-ladulte-et-de-lenfant-a-la-phase-initiale/",
+  "questions": 6
+ },
+ {
+  "code": "SEPSIS25F",
+  "titre": "Sepsis : fiches « en amont des urgences » et « de la période post-aiguë à la réintégration »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr",
+  "questions": 2
+ },
+ {
+  "code": "OBSURG22",
+  "titre": "Prise en charge des urgences obstétricales en médecine d'urgence (RPP)",
+  "emetteur": "SFMU–SFAR–CNGOF",
+  "lien": "https://sfar.org/prise-en-charge-des-urgences-obstetricales-en-medecine-durgence/",
+  "questions": 6
+ },
+ {
+  "code": "TCL22",
+  "titre": "Traumatisme crânien léger de l'adulte (RPP)",
+  "emetteur": "SFMU–SFAR",
+  "lien": "https://sfar.org/prise-en-charge-des-patients-presentant-un-traumatisme-cranien-leger-de-ladulte/",
+  "questions": 5
+ },
+ {
+  "code": "THROMB22",
+  "titre": "Anesthésie-réanimation pour thrombectomie mécanique de l'AVC ischémique (RPP)",
+  "emetteur": "SFAR–ANARLF et coll.",
+  "lien": "https://sfar.org/prise-en-charge-anesthesique-peri-procedurale-dune-revascularisation-cerebrale-par-thrombectomie/",
+  "questions": 6
+ },
+ {
+  "code": "FHS22",
+  "titre": "Facteurs humains en situation critique (RPP)",
+  "emetteur": "SFAR–FHS",
+  "lien": "https://sfar.org/facteurs-humains-en-situations-critiques/",
+  "questions": 5
+ },
+ {
+  "code": "ENV22",
+  "titre": "Réduction de l'impact environnemental de l'anesthésie générale (RPP)",
+  "emetteur": "SFAR–SF2H",
+  "lien": "https://sfar.org/reduction-de-limpact-environnemental-de-lanesthesie-generale/",
+  "questions": 3
+ },
+ {
+  "code": "PLEV23",
+  "titre": "Épanchement pleural liquidien en réanimation (RPP)",
+  "emetteur": "SFAR–SFMU–SRLF",
+  "lien": "https://sfar.org/epanchement-pleural-liquidien-de-ladulte-en-soins-critiques/",
+  "questions": 5
+ },
+ {
+  "code": "CCA23",
+  "titre": "Anesthésie pour chirurgie non cardiaque de l'adulte porteur de cardiopathie congénitale (RPP et fiches)",
+  "emetteur": "SFAR–SFC–SFP–CARO–SFCTCV",
+  "lien": "https://sfar.org/anesthesie-pour-chirurgie-non-cardiaque-des-patients-adultes-porteurs-de-cardiopathie-congenitale/",
+  "questions": 4
+ },
+ {
+  "code": "ORGAPED23",
+  "titre": "Organisation structurelle, matérielle et fonctionnelle des centres d'anesthésie pédiatrique (RPP)",
+  "emetteur": "SFAR–ADARPEF",
+  "lien": "https://sfar.org/organisation-de-lanesthesie-pediatrique/",
+  "questions": 4
+ },
+ {
+  "code": "ACOURG24",
+  "titre": "Gestion de l'anticoagulation dans un contexte d'urgence (RFE et algorithmes)",
+  "emetteur": "SFMU–SFAR–GIHP",
+  "lien": "https://sfar.org/gestion-de-lanticoagulation-dans-un-contexte-durgence/",
+  "questions": 8
+ },
+ {
+  "code": "DONANT24",
+  "titre": "Démarches anticipées en vue de don d'organes et de tissus (RBP)",
+  "emetteur": "Agence de la biomédecine",
+  "lien": "https://www.agence-biomedecine.fr",
+  "questions": 3
+ },
+ {
+  "code": "RHAR24",
+  "titre": "Ressources humaines en anesthésie : sécurité et organisation de la surveillance (RPP)",
+  "emetteur": "SFAR–CNPAR",
+  "lien": "https://sfar.org/preconisations-pour-les-ressources-humaines-medicales-en-anesthesie-programmee/",
+  "questions": 4
+ },
+ {
+  "code": "AC-ANA25",
+  "titre": "Aide cognitive — Anaphylaxie périopératoire (affiche RFE SFAR–SFA)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/",
+  "questions": 3
+ },
+ {
+  "code": "AC-EG",
+  "titre": "Aide cognitive — Embolie gazeuse iatrogène",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/embolie-gazeuse/",
+  "questions": 3
+ },
+ {
+  "code": "AC-EIG",
+  "titre": "Aide cognitive — Événement indésirable grave / décès : actions et communication avec les proches",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/evenement-indesirables-graves-deces/",
+  "questions": 3
+ },
+ {
+  "code": "AC-CRISE",
+  "titre": "Aide cognitive — Gestion d'une situation de crise",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/gestion-dune-situation-de-crise/",
+  "questions": 1
+ },
+ {
+  "code": "AC-TACHY",
+  "titre": "Aide cognitive — Tachycardie brutale",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/tachycardie-brutale/",
+  "questions": 3
+ },
+ {
+  "code": "AC-ACR-A",
+  "titre": "Aide cognitive — Arrêt cardiaque sur asystolie au bloc opératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/",
+  "questions": 3
+ },
+ {
+  "code": "AC-ACR-FV",
+  "titre": "Aide cognitive — Arrêt cardiaque sur TV ou FV au bloc opératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/acr-sur-tv-ou-fv-au-bloc-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-CESAR",
+  "titre": "Aide cognitive — Insuffisance d'analgésie au cours d'une césarienne sous APM (CAMR–CARO–CNGOF)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/insuffisance-danalgesie-en-cours-de-cesarienne-sous-anesthesie-peri-medullaire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-LAST",
+  "titre": "Aide cognitive — Intoxication aux anesthésiques locaux chez l'adulte",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/",
+  "questions": 5
+ },
+ {
+  "code": "AC-REVEIL",
+  "titre": "Aide cognitive — Retard de réveil chez l'adulte",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/",
+  "questions": 7
+ },
+ {
+  "code": "AC-BRADY",
+  "titre": "Aide cognitive — Bradycardie chez l'adulte (bloc et réanimation)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/bradycardie/",
+  "questions": 4
+ },
+ {
+  "code": "AC-FEU",
+  "titre": "Aide cognitive — Feu patient au bloc opératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/feu-patient-au-bloc-operatoire/",
+  "questions": 3
+ },
+ {
+  "code": "AC-HM",
+  "titre": "Aide cognitive — Hyperthermie maligne (Dantrium® et Agilus®)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/hyperthermie-maligne-per-anesthesique/",
+  "questions": 3
+ },
+ {
+  "code": "AC-ELEC",
+  "titre": "Aide cognitive — Panne d'alimentation électrique",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/panne-dalimentation-electrique/",
+  "questions": 1
+ },
+ {
+  "code": "AC-O2",
+  "titre": "Aide cognitive — Panne d'alimentation en oxygène au bloc opératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/panne-dalimentation-en-o2-au-bloc-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-RAT",
+  "titre": "Aide cognitive — Rachianesthésie totale (CAMR et comité douleur-ALR)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/rachianesthesie-totale/",
+  "questions": 2
+ },
+ {
+  "code": "CHOCH14",
+  "titre": "Réanimation du choc hémorragique (RFE)",
+  "emetteur": "SFAR–SFMU–SRLF et coll.",
+  "lien": "https://sfar.org/recommandations-sur-la-reanimation-du-choc-hemorragique/",
+  "questions": 7
+ },
+ {
+  "code": "IRA16",
+  "titre": "Insuffisance rénale aiguë en périopératoire et en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF",
+  "lien": "https://sfar.org/insuffisance-renale-aigue/",
+  "questions": 6
+ },
+ {
+  "code": "OEIL16",
+  "titre": "Protection oculaire en anesthésie et en réanimation (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/protection-oculaire-en-anesthesie-et-reanimation/",
+  "questions": 4
+ },
+ {
+  "code": "TABAC16",
+  "titre": "Prise en charge du tabagisme en périopératoire (RFE)",
+  "emetteur": "SFAR–OFT",
+  "lien": "https://sfar.org/recommandations-sur-la-prise-en-charge-du-tabagisme-en-periode-perioperatoire/",
+  "questions": 3
+ },
+ {
+  "code": "DPO16",
+  "titre": "Réactualisation de la recommandation sur la douleur postopératoire (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/reactualisation-de-la-recommandation-sur-la-douleur-postoperatoire/",
+  "questions": 5
+ },
+ {
+  "code": "TCG16",
+  "titre": "Prise en charge des traumatisés crâniens graves à la phase précoce (RFE)",
+  "emetteur": "SFAR–ANARLF et coll.",
+  "lien": "https://sfar.org/prise-en-charge-des-traumatises-craniens-graves-a-la-phase-precoce/",
+  "questions": 6
+ },
+ {
+  "code": "ALRPN19",
+  "titre": "Anesthésie locorégionale périnerveuse (RFE, actualisation)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/anesthesie-loco-regionale-perinerveuse/",
+  "questions": 4
+ },
+ {
+  "code": "AGE19",
+  "titre": "Anesthésie du sujet âgé : l'exemple de la fracture de l'extrémité supérieure du fémur (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/anesthesie-du-sujet-age-lexemple-de-fracture-de-lextremite-superieure-du-femur/",
+  "questions": 5
+ },
+ {
+  "code": "PAVM18",
+  "titre": "Pneumonies associées aux soins de réanimation (RFE)",
+  "emetteur": "SFAR–SRLF",
+  "lien": "https://sfar.org/pneumonies-associees-aux-soins-de-reanimation/",
+  "questions": 3
+ },
+ {
+  "code": "PELV19",
+  "titre": "Prise en charge des traumatisés pelviens graves à la phase précoce (RFE)",
+  "emetteur": "SFAR et coll.",
+  "lien": "https://sfar.org/prise-charges-traumatises-pelviens-graves-a-phase-precoce-24-premieres-heures/",
+  "questions": 4
+ },
+ {
+  "code": "SDRA17",
+  "titre": "Prise en charge du SDRA (traduction résumée des recommandations ATS/ESICM/SCCM)",
+  "emetteur": "ATS–ESICM–SCCM",
+  "lien": "https://www.srlf.org",
+  "questions": 2
+ },
+ {
+  "code": "APA18",
+  "titre": "Gestion des agents antiplaquettaires pour une procédure invasive programmée (propositions)",
+  "emetteur": "GIHP–GFHT",
+  "lien": "https://sfar.org/gestion-agents-antiplaquettaires-procedure-invasive-programmee/",
+  "questions": 5
+ },
+ {
+  "code": "BL18",
+  "titre": "Optimisation du traitement par bêtalactamines chez le patient de soins critiques (RPP)",
+  "emetteur": "SFPT–SFAR",
+  "lien": "https://sfar.org/optimisation-du-traitement-par-beta-lactamines-chez-le-patient-de-soins-critiques/",
+  "questions": 3
+ },
+ {
+  "code": "IHSC",
+  "titre": "Insuffisance hépatique en soins critiques (RFE)",
+  "emetteur": "SFAR–AFEF",
+  "lien": "https://sfar.org/insuffisance-hepatique-en-soins-critiques/",
+  "questions": 4
+ },
+ {
+  "code": "VAPED19",
+  "titre": "Gestion des voies aériennes de l'enfant (RFE)",
+  "emetteur": "SFAR–ADARPEF",
+  "lien": "https://sfar.org/gestion-des-voies-aeriennes-de-lenfant/",
+  "questions": 6
+ },
+ {
+  "code": "APU19",
+  "titre": "Gestion des antiplaquettaires en cas de procédure invasive non programmée ou d'hémorragie (propositions)",
+  "emetteur": "GIHP–GFHT–SFAR",
+  "lien": "https://sfar.org/gestion-des-agents-antiplaquettaires-en-cas-de-procedure-invasive-non-programmee-ou-dhemorragie/",
+  "questions": 6
+ },
+ {
+  "code": "PL19",
+  "titre": "Prévention et prise en charge des effets indésirables après ponction lombaire (fiche mémo)",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr",
+  "questions": 4
+ },
+ {
+  "code": "RACOR19",
+  "titre": "Réhabilitation améliorée après arthroplastie de hanche et de genou (RFE)",
+  "emetteur": "SFAR–SOFCOT",
+  "lien": "https://sfar.org/rehabilitation-amelioree-chirurgie-orthopedique-lourde-membre-inferieur/",
+  "questions": 3
+ },
+ {
+  "code": "RACLO19",
+  "titre": "Réhabilitation améliorée après lobectomie pulmonaire (RFE)",
+  "emetteur": "SFAR–SFCTCV",
+  "lien": "https://sfar.org/rehabilitation-amelioree-apres-lobectomie-pulmonaire/",
+  "questions": 4
+ },
+ {
+  "code": "BRUL19",
+  "titre": "Prise en charge du brûlé grave à la phase aiguë (RPP)",
+  "emetteur": "SFAR–SFB et coll.",
+  "lien": "https://sfar.org/prise-en-charge-du-brule-grave-a-la-phase-aigue-chez-ladulte-et-lenfant/",
+  "questions": 5
+ },
+ {
+  "code": "TVM19",
+  "titre": "Prise en charge des traumatisés vertébro-médullaires à la phase précoce (RFE, actualisation)",
+  "emetteur": "SFAR et coll.",
+  "lien": "https://sfar.org/prise-en-charge-des-patients-presentant-ou-a-risque-de-traumatisme-vertebromedullaire/",
+  "questions": 4
+ },
+ {
+  "code": "TABD19",
+  "titre": "Traumatisme abdominal grave de l'adulte : les 48 premières heures (RFE)",
+  "emetteur": "SFAR–SFMU et coll.",
+  "lien": "https://sfar.org/prise-en-charge-du-traumatisme-abdominal-grave-de-ladulte-les-48-premieres-heures/",
+  "questions": 3
+ },
+ {
+  "code": "ANEM19",
+  "titre": "Gestion et prévention de l'anémie (hors hémorragie aiguë) en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF",
+  "lien": "https://sfar.org/gestion-et-prevention-de-lanemie-hors-hemorragie-aigue-chez-le-patient-adulte-de-soins-critiques/",
+  "questions": 3
+ },
+ {
+  "code": "TIH19",
+  "titre": "Diagnostic et prise en charge d'une thrombopénie induite par l'héparine (propositions)",
+  "emetteur": "GIHP–GFHT–SFAR",
+  "lien": "https://sfar.org/propositions-tih-gihp-gfht-sfar/",
+  "questions": 4
+ },
+ {
+  "code": "PREC20",
+  "titre": "Prise en charge de la patiente avec une pré-éclampsie sévère (RFE)",
+  "emetteur": "SFAR–CNGOF",
+  "lien": "https://sfar.org/prise-en-charge-de-la-patiente-avec-une-pre-eclampsie-severe/",
+  "questions": 3
+ },
+ {
+  "code": "TSM20",
+  "titre": "Traumatisme sévère de membre(s) : les 24 premières heures (RFE)",
+  "emetteur": "SFAR–SFMU et coll.",
+  "lien": "https://sfar.org/prise-en-charge-des-patients-presentant-un-traumatisme-severe-de-membres/",
+  "questions": 2
+ },
+ {
+  "code": "SOLU21",
+  "titre": "Choix du soluté pour le remplissage vasculaire en situation critique (RFE)",
+  "emetteur": "SFAR–SFMU",
+  "lien": "https://sfar.org/choix-du-solute-pour-le-remplissage-vasculaire-en-situation-critique/",
+  "questions": 3
+ },
+ {
+  "code": "RAACC21",
+  "titre": "Réhabilitation améliorée après chirurgie cardiaque adulte sous CEC (RFE)",
+  "emetteur": "SFAR–SFCTCV",
+  "lien": "https://sfar.org/rehabilitation-amelioree-apres-chirurgie-cardiaque-adulte-sous-cec-ou-a-coeur-battant/",
+  "questions": 8
+ },
+ {
+  "code": "CESAN",
+  "titre": "Insuffisance d'analgésie au cours de la césarienne sous anesthésie périmédullaire (préconisations)",
+  "emetteur": "CARO–CNGOF–Ciane",
+  "lien": "https://sfar.org",
+  "questions": 4
+ },
+ {
+  "code": "ERC25-ALS",
+  "titre": "Réanimation cardiopulmonaire spécialisée de l'adulte (ALS)",
+  "emetteur": "ERC",
+  "lien": "https://www.erc.edu/media/vedoa2ga/gl2025-05-als-e.pdf",
+  "questions": 10
+ },
+ {
+  "code": "ERC25-BLS",
+  "titre": "Réanimation cardiopulmonaire de base de l'adulte (BLS)",
+  "emetteur": "ERC",
+  "lien": "https://www.erc.edu/media/wrhj5sye/gl2025-04-bls-e.pdf",
+  "questions": 1
+ },
+ {
+  "code": "ERC25-PLS",
+  "titre": "Réanimation pédiatrique (PLS)",
+  "emetteur": "ERC",
+  "lien": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english/",
+  "questions": 3
+ },
+ {
+  "code": "ERC25-NLS",
+  "titre": "Réanimation du nouveau-né et aide à la transition à la naissance (NLS)",
+  "emetteur": "ERC",
+  "lien": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english/",
+  "questions": 7
+ },
+ {
+  "code": "ERC25-FA",
+  "titre": "Premiers secours (First aid)",
+  "emetteur": "ERC",
+  "lien": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english/",
+  "questions": 2
+ },
+ {
+  "code": "AC25FR",
+  "titre": "L'arrêt cardiaque en France en 2025 (synthèse des recommandations ERC 2025)",
+  "emetteur": "CFRC (Dr D. Thiercelin)",
+  "lien": "https://cprguidelines.eu",
+  "questions": 4
+ },
+ {
+  "code": "PBM22",
+  "titre": "Gestion du capital sanguin en pré, per et postopératoire et en obstétrique (RBP)",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3193968/fr/gestion-du-capital-sanguin-en-pre-per-et-post-operatoire-et-en-obstetrique",
+  "questions": 10
+ },
+ {
+  "code": "HPP15",
+  "titre": "Prise en charge de l'hémorragie du post-partum (questions fréquentes)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org",
+  "questions": 2
+ },
+ {
+  "code": "HAS-CL22",
+  "titre": "Un second souffle en 2022 pour la check-list « Sécurité du patient au bloc opératoire »",
+  "emetteur": "HAS (Cabarrot et coll.)",
+  "lien": "https://www.has-sante.fr/jcms/p_3419370/fr/la-check-list-personnalisee-pour-la-securite-du-patient-au-bloc-operatoire",
+  "questions": 2
+ },
+ {
+  "code": "SSP-DESAT",
+  "titre": "SSP « Gestion d'une désaturation au bloc opératoire chez un patient intubé en ventilation mécanique »",
+  "emetteur": "CFAR–SFAR–HAS",
+  "lien": "https://cfar.org/wp-content/uploads/2015/12/SSP1-DesaturationauBlocPatientIntube1.pdf",
+  "questions": 3
+ },
+ {
+  "code": "SSP-SITE",
+  "titre": "SSP « Gestion d'une erreur de côté ou de site opératoire »",
+  "emetteur": "CFAR–SFAR–HAS",
+  "lien": "https://cfar.org/wp-content/uploads/2015/12/SSP-Erreurdecote.pdf",
+  "questions": 3
+ },
+ {
+  "code": "SSP-PM",
+  "titre": "SSP « Bistouri électrique et stimulateurs ou défibrillateurs cardiaques implantés »",
+  "emetteur": "CFAR–HAS",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2018-11/3__ssp_be_fiche_cfar_stim_card.pdf",
+  "questions": 4
+ },
+ {
+  "code": "SSP-COOP",
+  "titre": "SSP « Coopération entre anesthésistes-réanimateurs et chirurgiens »",
+  "emetteur": "HAS–CFAR–FCVD–SFAR",
+  "lien": "https://www.has-sante.fr/jcms/c_2587220/fr/cooperation-entre-anesthesistes-reanimateurs-et-chirurgiens-mieux-travailler-en-equipe",
+  "questions": 3
+ },
+ {
+  "code": "SSP-NOGO",
+  "titre": "SSP « No Go au bloc opératoire »",
+  "emetteur": "HAS–Orthorisq et coll.",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2018-11/1._ssp_no_go.pdf",
+  "questions": 3
+ },
+ {
+  "code": "SSP-ATT",
+  "titre": "SSP « Gestion périopératoire des patients sous antithrombotiques »",
+  "emetteur": "HAS et coll.",
+  "lien": "https://www.has-sante.fr/upload/docs/application/pdf/2026-08/dir1/ssp3_gestion_perioperatoire_des_patients_sous_antithrombotiques.pdf",
+  "questions": 4
+ },
+ {
+  "code": "ERC25-PR",
+  "titre": "Soins post-réanimation (post-resuscitation care)",
+  "emetteur": "ERC–ESICM",
+  "lien": "https://www.erc.edu/media/atqopqm4/gl2025-07-post-resus-e.pdf",
+  "questions": 6
+ },
+ {
+  "code": "AC-CHOC",
+  "titre": "Aide cognitive — Choc hémorragique per et/ou postopératoire",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/choc-hemorragique-per-et-ou-post-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-DESAT",
+  "titre": "Aide cognitive — Désaturation au bloc opératoire (patient intubé ou sous dispositif supraglottique)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/desaturation-au-bloc-2/",
+  "questions": 3
+ },
+ {
+  "code": "AC-FIBRO",
+  "titre": "Aide cognitive — Fibro-intubation vigile pour intubation difficile prévue (CAMR–CARORL)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/fibro-intubation-vigile/",
+  "questions": 2
+ },
+ {
+  "code": "AC-UVIH",
+  "titre": "Aide cognitive — Urgence vitale et arrêt cardiaque en service d'hospitalisation conventionnelle (adulte)",
+  "emetteur": "HAS–SFAR",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-adulte/",
+  "questions": 2
+ },
+ {
+  "code": "AC-CONV",
+  "titre": "Aide cognitive — Crise convulsive périopératoire (hors pédiatrie)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/crise-convulsive-en-perioperatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-IO",
+  "titre": "Aide cognitive — Cathéter intra-osseux",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/acc-catheter-intra-osseux/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-BRONCHO",
+  "titre": "Aide cognitive — Bronchospasme en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/bronchospasme/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-VMD",
+  "titre": "Aide cognitive — Ventilation au masque facial difficile chez l'enfant de moins de 8 ans",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-IOT",
+  "titre": "Aide cognitive — Intubation difficile non prévue chez l'enfant de moins de 8 ans",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-LARYNX",
+  "titre": "Aide cognitive — Laryngospasme en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/laryngospasme-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-LAST",
+  "titre": "Aide cognitive — Intoxication aux anesthésiques locaux en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-ANA",
+  "titre": "Aide cognitive — Anaphylaxie de grade ≥ II en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-HM",
+  "titre": "Aide cognitive — Hyperthermie maligne en pédiatrie",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/",
+  "questions": 2
+ },
+ {
+  "code": "AC-P-ACR",
+  "titre": "Aide cognitive — Arrêt cardiaque chez l'enfant au bloc opératoire",
+  "emetteur": "CAMR–ADARPEF",
+  "lien": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-HTA",
+  "titre": "Aide cognitive — Hypotension en SSPI",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/hypotension-en-sspi/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-DX",
+  "titre": "Aide cognitive — Désaturation en SSPI, patient extubé",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-extube/",
+  "questions": 2
+ },
+ {
+  "code": "AC-SSPI-DI",
+  "titre": "Aide cognitive — Désaturation en SSPI, patient intubé",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/desaturation-en-sspi-patient-intube/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-IOT",
+  "titre": "Aide cognitive — Intubation difficile imprévue en réanimation",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/intubation-difficile-en-reanimation/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-DESAT",
+  "titre": "Aide cognitive — Désaturation brutale inattendue en réanimation (patient ventilé)",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-EXTUB",
+  "titre": "Aide cognitive — Extubation accidentelle en réanimation",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/",
+  "questions": 1
+ },
+ {
+  "code": "AC-R-ACR",
+  "titre": "Aide cognitive — Arrêt cardiaque en service de réanimation",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/acr-en-reanimation-adulte/",
+  "questions": 1
+ },
+ {
+  "code": "AC-CHOC-T",
+  "titre": "Aide cognitive — Choc hémorragique post-traumatique",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/acc-choc-hemorragique-trauma/",
+  "questions": 2
+ },
+ {
+  "code": "AC-TR-PRE",
+  "titre": "Aides cognitives trauma grave en préhospitalier (SFAR–SFMU)",
+  "emetteur": "SFAR–SFMU",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/",
+  "questions": 3
+ },
+ {
+  "code": "AC-TR-INTRA",
+  "titre": "Aides cognitives trauma grave en intrahospitalier (SFAR–SFMU)",
+  "emetteur": "SFAR–SFMU",
+  "lien": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-ACR",
+  "titre": "Aide cognitive — Arrêt cardiaque maternel",
+  "emetteur": "CAMR–CARO",
+  "lien": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-HPP",
+  "titre": "Aide cognitive — Hémorragie du post-partum",
+  "emetteur": "CAMR–CARO",
+  "lien": "https://sfar.org/download/hemorragie-du-post-partum/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-EA",
+  "titre": "Aide cognitive — Embolie amniotique",
+  "emetteur": "CAMR–CARO",
+  "lien": "https://sfar.org/download/embolie-amniotique/",
+  "questions": 2
+ },
+ {
+  "code": "AC-O-ECL",
+  "titre": "Aide cognitive — Éclampsie",
+  "emetteur": "CAMR–CARO",
+  "lien": "https://sfar.org/download/eclampsie-2/",
+  "questions": 2
+ },
+ {
+  "code": "AC-UVIH-P",
+  "titre": "Aide cognitive — Urgence vitale et arrêt cardiaque pédiatriques en service d'hospitalisation conventionnelle",
+  "emetteur": "HAS–SFAR",
+  "lien": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/",
+  "questions": 2
+ },
+ {
+  "code": "AC-EIR",
+  "titre": "Aide cognitive — Effet indésirable receveur (EIR) transfusionnel",
+  "emetteur": "CAMR–SFVTT",
+  "lien": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/",
+  "questions": 2
+ },
+ {
+  "code": "AC-R-HTA",
+  "titre": "Aide cognitive — Hypotension artérielle brutale en réanimation",
+  "emetteur": "CAMR–SFAR",
+  "lien": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/",
+  "questions": 6
+ },
+ {
+  "code": "BRIS",
+  "titre": "Bris dentaires périanesthésiques (recommandations d'experts)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/bris-dentaires-perianesthesiques/",
+  "questions": 5
+ },
+ {
+  "code": "EPI12",
+  "titre": "Examens préinterventionnels systématiques (RFE)",
+  "emetteur": "SFAR",
+  "lien": "https://sfar.org/examens-preinterventionnels-systematiques/",
+  "questions": 4
+ },
+ {
+  "code": "IOTREA16",
+  "titre": "Intubation et extubation du patient de réanimation (RFE)",
+  "emetteur": "SFAR–SRLF–GFRUP",
+  "lien": "https://sfar.org/intubation-et-extubation-du-patient-de-reanimation/",
+  "questions": 4
+ },
+ {
+  "code": "LAT25",
+  "titre": "Décisions de limitation et d'arrêt des traitements (LAT) en soins critiques de l'adulte (RFE)",
+  "emetteur": "SFAR–SOFMER",
+  "lien": "https://sfar.org/decisions-de-limitation-et-darret-de-traitements-lat-en-soins-critiques-de-ladulte/",
+  "questions": 3
+ },
+ {
+  "code": "PANC21",
+  "titre": "Pancréatite aiguë grave du patient adulte en soins critiques (RFE)",
+  "emetteur": "SFAR et coll.",
+  "lien": "https://sfar.org/pancreatite-aigue-grave-du-patient-adulte-en-soins-critiques/",
+  "questions": 3
+ },
+ {
+  "code": "PERT16",
+  "titre": "Pertinence de la prescription des examens biologiques et de la radiographie thoracique en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF",
+  "lien": "https://sfar.org/pertinence-de-la-prescription-des-examens-biologiques-et-de-la-radiographie-thoracique-en-reanimation/",
+  "questions": 4
+ },
+ {
+  "code": "PLYO20",
+  "titre": "Indications de transfusion de plasma lyophilisé (PLYO) en choc hémorragique ou à risque de transfusion massive, en milieu civil (RPP)",
+  "emetteur": "SFAR et coll.",
+  "lien": "https://sfar.org/indications-de-transfusion-de-plasmas-lyophilises-plyo-chez-un-patient-en-choc-hemorragique-ou-a-risque-de-transfusion-massive-en-milieu-civil/",
+  "questions": 3
+ },
+ {
+  "code": "SIMU19",
+  "titre": "Intérêts de l'apprentissage par simulation en soins critiques (RPP)",
+  "emetteur": "SRLF–SFAR–SFMU–SOFRASIMS",
+  "lien": "https://sfar.org/interets-de-lapprentissage-par-simulation-en-soins-critiques/",
+  "questions": 3
+ },
+ {
+  "code": "THOR15",
+  "titre": "Traumatisme thoracique : prise en charge des 48 premières heures (RFE)",
+  "emetteur": "SFAR–SFMU et coll.",
+  "lien": "https://sfar.org/traumatisme-thoracique-prise-en-charge-des-48-premieres-heures/",
+  "questions": 5
+ },
+ {
+  "code": "TIH11",
+  "titre": "Transport intrahospitalier des patients à risque vital, nouveau-né exclu (RFE)",
+  "emetteur": "SRLF–SFAR–SFMU",
+  "lien": "https://sfar.org/transport-intrahospitalier-des-patients-a-risque-vital-nouveau-ne-exclu/",
+  "questions": 5
+ },
+ {
+  "code": "TRACH17",
+  "titre": "Trachéotomie en réanimation (RFE)",
+  "emetteur": "SFAR–SRLF–SFORL",
+  "lien": "https://sfar.org/tracheotomie-en-reanimation/",
+  "questions": 3
+ },
+ {
+  "code": "EME18",
+  "titre": "Prise en charge des états de mal épileptiques en préhospitalier, en structure d'urgence et en réanimation dans les 48 premières heures (RFE)",
+  "emetteur": "SRLF–SFMU, avec le GFRUP",
+  "lien": "https://hal-u-picardie.archives-ouvertes.fr/hal-03601064",
+  "questions": 11
+ },
+ {
+  "code": "TENUE21",
+  "titre": "Tenue vestimentaire au bloc opératoire (RPP)",
+  "emetteur": "SFAR–SF2H",
+  "lien": "https://sfar.org/tenue-vestimentaire-au-bloc-operatoire/",
+  "questions": 5
+ },
+ {
+  "code": "SECREA08",
+  "titre": "Sécurisation des procédures à risques en réanimation (recommandations d'experts)",
+  "emetteur": "SRLF–SFAR",
+  "lien": "https://sfar.org/securisation-des-procedures-a-risques-en-reanimation-risque-infectieux-exclu/",
+  "questions": 5
+ },
+ {
+  "code": "PNO23",
+  "titre": "Prise en charge du pneumothorax spontané primaire (RFE)",
+  "emetteur": "SPLF–SFMU–SRLF–SFAR–SFCTCV",
+  "lien": "https://doi.org/10.1186/s13613-023-01181-2",
+  "questions": 5
+ },
+ {
+  "code": "CS26",
+  "titre": "Prise en charge du choc cardiogénique de l'adulte (recommandations d'experts)",
+  "emetteur": "SRLF–SFC, avec la SFAR et la SFCTCV",
+  "lien": "https://doi.org/10.1016/j.aicoj.2026.100038",
+  "questions": 4
+ },
+ {
+  "code": "TTM16",
+  "titre": "Contrôle ciblé de la température en réanimation, hors nouveau-nés (RFE)",
+  "emetteur": "SRLF–SFAR",
+  "lien": "https://sfar.org/controle-cible-de-la-temperature-en-reanimation-hors-nouveau-nes/",
+  "questions": 3
+ },
+ {
+  "code": "LATURG18",
+  "titre": "Limitations et arrêts des traitements de suppléance vitale chez l'adulte dans le contexte de l'urgence (RPC)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://doi.org/10.3166/rea-2018-0047",
+  "questions": 2
+ },
+ {
+  "code": "ABORD19",
+  "titre": "Gestion des abords vasculaires en réanimation (RFE)",
+  "emetteur": "SRLF, avec le GFRUP et l’ADARPEF",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 4
+ },
+ {
+  "code": "ACID19",
+  "titre": "Diagnostic et prise en charge de l'acidose métabolique (RFE)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 4
+ },
+ {
+  "code": "INTOX20",
+  "titre": "Prise en charge des intoxications médicamenteuses et par drogues récréatives (RFE)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 5
+ },
+ {
+  "code": "ENC25",
+  "titre": "Prise en charge de l'encéphalopathie aiguë sévère en réanimation (consensus d'experts)",
+  "emetteur": "SRLF",
+  "lien": "https://doi.org/10.1186/s13613-025-01436-0",
+  "questions": 2
+ },
+ {
+  "code": "EER25",
+  "titre": "Épuration extrarénale en réanimation (conférence de consensus)",
+  "emetteur": "SRLF–GFRUP",
+  "lien": "https://doi.org/10.1186/s13613-025-01517-0",
+  "questions": 2
+ },
+ {
+  "code": "DYSP25",
+  "titre": "Prise en charge de la dyspnée aiguë en urgence (RFE)",
+  "emetteur": "SFMU–SRLF",
+  "lien": "https://www.sfmu.org/upload/consensus/RFE_Dyspneee_sfmu_srlf2025.pdf",
+  "questions": 3
+ },
+ {
+  "code": "O2HYP24",
+  "titre": "Oxygénothérapie dans l'insuffisance respiratoire aiguë hypoxémique (conférence de consensus)",
+  "emetteur": "SRLF–SFMU",
+  "lien": "https://doi.org/10.1186/s13613-024-01367-2",
+  "questions": 2
+ },
+ {
+  "code": "ASTH18",
+  "titre": "Prise en charge de l'exacerbation sévère d'asthme (RFE)",
+  "emetteur": "SFMU–SRLF, avec le GFRUP",
+  "lien": "https://www.srlf.org/article/referentiels",
+  "questions": 6
+ },
+ {
+  "code": "DEB7",
+  "titre": "Debriefing n° 7 — DAI et stimulateurs : les pièges",
+  "emetteur": "CFAR",
+  "lien": "https://www.cfar.org",
+  "questions": 8
+ },
+ {
+  "code": "ERC25-SPE",
+  "titre": "Arrêt cardiaque en circonstances particulières (ERC 2025)",
+  "emetteur": "ERC",
+  "lien": "https://cprguidelines.eu",
+  "questions": 9
+ },
+ {
+  "code": "FSP-CURARES",
+  "titre": "Flash sécurité patient « Le stockage des curares »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-KCL",
+  "titre": "Flash sécurité patient « Accidents liés à un médicament à risque : le potassium »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-CVC",
+  "titre": "Flash sécurité patient « Cathéter veineux central et embolie gazeuse »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3468279/fr/flash-securite-patient-catheter-veineux-central-et-embolie-gazeuse-il-suffit-d-une-bulle-et-tout-bascule",
+  "questions": 1
+ },
+ {
+  "code": "FSP-ALR",
+  "titre": "Flash sécurité patient « Erreur de côté lors d'une anesthésie locorégionale »",
+  "emetteur": "HAS–CFAR",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-TUNNEL",
+  "titre": "Flash sécurité patient « Effet tunnel en santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-FATIGUE",
+  "titre": "Flash sécurité patient « Fatigue des professionnels de santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-MATERIEL",
+  "titre": "Flash sécurité patient « Oubli de matériel chirurgical et infections associées aux soins »",
+  "emetteur": "HAS",
+  "lien": "https://has-sante.fr/jcms/p_3552083/fr/flash-securite-patient-oubli-de-materiel-chirurgical-et-infections-associees-aux-soins-les-bons-comptes-font-les-bons-soins",
+  "questions": 1
+ },
+ {
+  "code": "FSP-LANGUE",
+  "titre": "Flash sécurité patient « Barrières linguistiques en santé »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-FER",
+  "titre": "Flash sécurité patient « Fers injectables. Ce n'est pas une mince affaire ! »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 3
+ },
+ {
+  "code": "FSP-TRACHEO",
+  "titre": "Flash sécurité patient « Patient trachéotomisé en soins critiques »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-LIDO",
+  "titre": "Flash sécurité patient « Never events : lidocaïne et colchicine »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 1
+ },
+ {
+  "code": "FSP-POLYT",
+  "titre": "Flash sécurité patient « Prise en charge des patients polytraumatisés. Quand un parcours s'enraye, l'organisation déraille ! »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 3
+ },
+ {
+  "code": "FSP-INFDIG",
+  "titre": "Flash sécurité patient « Complications infectieuses en chirurgie digestive. Repérer, partager, agir sans tarder »",
+  "emetteur": "HAS",
+  "lien": "https://www.has-sante.fr/jcms/p_3240311/fr/flash-securite-patient",
+  "questions": 2
+ }
+]
